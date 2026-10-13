@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="420" viewBox="0 0 520 420">
+  <path d="M60 210 C 40 90, 200 20, 320 50 C 460 85, 510 190, 460 300 C 410 400, 220 410, 130 360 C 70 325, 70 260, 60 210 Z" fill="#e3eee8"/>
+  <circle cx="455" cy="70" r="26" fill="#f6dccb"/>
+  <circle cx="80" cy="360" r="14" fill="#d6cfe8"/>
+  <circle cx="490" cy="330" r="9" fill="#b8d4e3"/>
+  <path d="M70 215 Q 150 135 230 215 Q 150 295 70 215 Z" fill="#ffffff" stroke="#2d6a58" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="150" cy="215" r="34" fill="#8fbca8"/>
+  <circle cx="150" cy="215" r="16" fill="#24433a"/>
+  <circle cx="160" cy="204" r="7" fill="#ffffff"/>
+  <path d="M235 215 C 275 215, 280 150, 320 150" fill="none" stroke="#8fbca8" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <path d="M235 215 C 275 215, 285 280, 325 285" fill="none" stroke="#e7a77f" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <g stroke="#9cb9ad" stroke-width="3">
+    <line x1="320" y1="150" x2="390" y2="115"/>
+    <line x1="320" y1="150" x2="380" y2="205"/>
+    <line x1="390" y1="115" x2="450" y2="165"/>
+    <line x1="380" y1="205" x2="450" y2="165"/>
+    <line x1="380" y1="205" x2="325" y2="285"/>
+    <line x1="380" y1="205" x2="420" y2="270"/>
+    <line x1="450" y1="165" x2="420" y2="270"/>
+    <line x1="325" y1="285" x2="420" y2="270"/>
+    <line x1="390" y1="115" x2="380" y2="205"/>
+  </g>
+  <circle cx="320" cy="150" r="15" fill="#8fbca8"/>
+  <circle cx="390" cy="115" r="13" fill="#b8d4e3"/>
+  <circle cx="380" cy="205" r="19" fill="#2d6a58"/>
+  <circle cx="450" cy="165" r="14" fill="#d6cfe8"/>
+  <circle cx="325" cy="285" r="15" fill="#f3cbb3"/>
+  <circle cx="420" cy="270" r="12" fill="#8fbca8"/>
+</svg>

@@ -2,23 +2,291 @@
 <html lang="en">
 
 <!--
-WRITTEN BY: Your name here
-EMAIL: Your email here
+WRITTEN BY: Tracy Zexi Chen
+EMAIL: zexic7@uci.edu
 -->
 
 <head>
   <meta charset="utf-8">
-  <meta name="author" content="Your name here">
-  <meta name="description" content="description of your page">
-   <!-- you would link to an external stylesheet here! -->
-   <!-- you would also link to Bootstrap here! -->
-  <title>title here</title>
+  <meta name="author" content="Zexi (Tracy) Chen">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zexi (Tracy) Chen - undergraduate researcher in visual neuroscience and machine learning at UC Irvine.">
+  <title>Zexi (Tracy) Chen | Home</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <p>
-    <a href="http://validator.w3.org/check?uri=referer">
-       W3C validator
-    </a>
-  </p>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-name" href="index.html"><span class="logo-mark" aria-hidden="true">TC</span>Tracy Chen</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a class="active" href="index.html" aria-current="page">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Intro -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="hero-id">
+            <img class="hero-photo" src="images/avatar.jpg" alt="Illustrated portrait of Zexi (Tracy) Chen smiling, with cherry blossoms behind her">
+            <p class="pill"><span class="pulse" aria-hidden="true"></span>Applying to PhD programs &middot; Fall 2027</p>
+          </div>
+          <h1 id="hero-title">Hi, I'm Tracy <span class="wave" aria-hidden="true">&#128075;</span></h1>
+          <p class="tagline">I study how the brain <em>sees</em>, and how machines can learn to see a little more like us.</p>
+          <p>
+            I am a fourth-year student at UC Irvine studying <strong>Cognitive Sciences (Honors)</strong>
+            and <strong>Computer Science</strong>. My research combines fMRI, EEG, psychophysics and
+            eye tracking with graph learning and vision-language models.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn" href="research.html">See my research</a>
+            <a class="btn btn-outline" href="contact.html">Get in touch</a>
+          </div>
+          <ul class="social">
+            <li><a href="mailto:zexic7@uci.edu" aria-label="Email"><span class="icon fa-solid fa-envelope" aria-hidden="true"></span></a></li>
+            <li><a href="https://github.com/TracyZexiChen" aria-label="GitHub"><span class="icon fa-brands fa-github" aria-hidden="true"></span></a></li>
+            <li><a href="https://www.linkedin.com/in/tracy-zexi-chen" aria-label="LinkedIn"><span class="icon fa-brands fa-linkedin-in" aria-hidden="true"></span></a></li>
+          </ul>
+        </div>
+        <div class="hero-art">
+          <img src="images/hero.svg" alt="Illustration of an eye sending signals to a network of brain regions">
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+
+      <!-- Research interests -->
+      <section class="section" aria-labelledby="interests-title">
+        <p class="eyebrow">What I work on</p>
+        <h2 id="interests-title">Research Interests</h2>
+        <div class="interest-grid">
+          <div class="interest">
+            <span class="interest-icon green"><span class="icon fa-solid fa-eye" aria-hidden="true"></span></span>
+            <h3>Visual Neuroscience</h3>
+            <p>How the visual cortex is organized, from the fovea to the periphery, in typical and amblyopic vision.</p>
+          </div>
+          <div class="interest">
+            <span class="interest-icon peach"><span class="icon fa-solid fa-brain" aria-hidden="true"></span></span>
+            <h3>fMRI &amp; EEG</h3>
+            <p>Resting-state connectivity at 3T and 7T, physiological signals, and EEG during natural movie watching.</p>
+          </div>
+          <div class="interest">
+            <span class="interest-icon blue"><span class="icon fa-solid fa-diagram-project" aria-hidden="true"></span></span>
+            <h3>Graph Learning</h3>
+            <p>Graph and hypergraph models for brain data, and careful evaluation with nested cross-validation.</p>
+          </div>
+          <div class="interest">
+            <span class="interest-icon lavender"><span class="icon fa-solid fa-robot" aria-hidden="true"></span></span>
+            <h3>Vision-Language Models</h3>
+            <p>How models like CLIP and MLLMs behave under realistic optical blur, compared with human vision.</p>
+          </div>
+          <div class="interest">
+            <span class="interest-icon green"><span class="icon fa-solid fa-scale-balanced" aria-hidden="true"></span></span>
+            <h3>Metacognition</h3>
+            <p>How confident we are in what we see, and how well that confidence matches accuracy.</p>
+          </div>
+          <div class="interest">
+            <span class="interest-icon peach"><span class="icon fa-solid fa-universal-access" aria-hidden="true"></span></span>
+            <h3>Accessible AI</h3>
+            <p>Using computer vision to help blind and low-vision users follow shared screens in meetings.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected research -->
+      <section class="section" aria-labelledby="featured-title">
+        <p class="eyebrow">Highlights</p>
+        <h2 id="featured-title">Selected Research</h2>
+        <div class="featured-grid">
+          <article class="card feature">
+            <img class="project-img" src="images/fmri.svg" alt="Illustration of a brain with colored activation spots">
+            <div class="project-body">
+              <p class="when">VSS 2026 &middot; 3T &amp; 7T fMRI</p>
+              <h3>The fovea in V1</h3>
+              <p>How the center of vision is wired differently from the periphery, in people with typical and amblyopic vision.</p>
+            </div>
+          </article>
+          <article class="card feature">
+            <img class="project-img" src="images/connectivity.svg" alt="Illustration of a brain connectivity matrix and a small network graph">
+            <div class="project-body">
+              <p class="when">IEEE BIBM 2026 &middot; Oral</p>
+              <h3>Honest graph learning</h3>
+              <p>A confound-aware check of whether disease-based graph priors really help models on biomedical data.</p>
+            </div>
+          </article>
+          <article class="card feature">
+            <img class="project-img" src="images/blur.svg" alt="Illustration of a sharp picture next to the same picture blurred">
+            <div class="project-body">
+              <p class="when">Ongoing &middot; VLMs &amp; optics</p>
+              <h3>Models under blur</h3>
+              <p>How vision-language models change their answers and confidence when images get realistic optical blur.</p>
+            </div>
+          </article>
+        </div>
+        <p class="more-link"><a href="research.html">All research, papers and talks <span class="icon fa-solid fa-arrow-right" aria-hidden="true"></span></a></p>
+      </section>
+
+      <!-- News -->
+      <section class="section" aria-labelledby="news-title">
+        <p class="eyebrow">Recent updates</p>
+        <h2 id="news-title">News</h2>
+        <ul class="news-list">
+          <li>
+            <span class="date">Dec 2026</span>
+            <span><span class="badge blue">Upcoming</span> I will give an oral presentation at <strong>IEEE BIBM 2026</strong> on our accepted paper about disease-derived priors in biomedical graph learning.</span>
+          </li>
+          <li>
+            <span class="date">Sep 2026</span>
+            <span>Received the <strong>Otto Shaler Scholarship</strong> for 2026&ndash;2027.</span>
+          </li>
+          <li>
+            <span class="date">Aug 2026</span>
+            <span>Finished my summer research internship at the CANDY Lab, Martinos Center (MGH / Harvard Medical School).</span>
+          </li>
+          <li>
+            <span class="date">Jul 2026</span>
+            <span>Started <a href="projects.html">Meeting Intelligence</a>, an accessible meeting agent for blind users.</span>
+          </li>
+          <li>
+            <span class="date">Jun 2026</span>
+            <span>Became a <strong>Break Through Tech AI</strong> fellow (Cornell ML certificate + AI Studio).</span>
+          </li>
+          <li>
+            <span class="date">May 2026</span>
+            <span>Presented a poster on V1 foveal architecture at <strong>VSS 2026</strong> in St. Pete Beach, Florida.</span>
+          </li>
+          <li>
+            <span class="date">Nov 2025</span>
+            <span>Presented a poster at <strong>SfN 2025</strong> in San Diego and received the SfN Trainee Professional Development Award.</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Education -->
+      <section class="section" aria-labelledby="edu-title">
+        <p class="eyebrow">Education</p>
+        <h2 id="edu-title">Where I Study</h2>
+        <article class="card edu-card">
+          <span class="edu-icon" aria-hidden="true"><span class="icon fa-solid fa-graduation-cap"></span></span>
+          <div>
+            <div class="card-top">
+              <h3>University of California, Irvine</h3>
+              <span class="when">Sep 2023 &ndash; Jun 2027</span>
+            </div>
+            <p class="sub">B.S. Cognitive Sciences (Honors) &amp; B.S. Computer Science &middot; GPA 3.89 / 4.00</p>
+            <ul>
+              <li>Honors thesis: <em>Characterizing the Relationship Between Confidence and Accuracy at Intercardinal Visual Field Locations</em></li>
+              <li>Selected coursework: Perception and Attention (Graduate), Computational Models of Cognition (UC Berkeley), Machine Learning, AI, Statistical Modeling, Neural Analytics, Linear Algebra</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- Awards -->
+      <section class="section" aria-labelledby="awards-title">
+        <p class="eyebrow">Recognition</p>
+        <h2 id="awards-title">Honors &amp; Awards</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Scholarships, grants and awards</caption>
+            <thead>
+              <tr>
+                <th scope="col" id="award-award">Award</th>
+                <th scope="col" id="award-year">Year</th>
+                <th scope="col" id="award-amount">Amount</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" id="award-r1" headers="award-award">Otto Shaler Scholarship</th>
+                <td headers="award-r1 award-year">2026&ndash;2027</td>
+                <td headers="award-r1 award-amount">$3,000</td>
+              </tr>
+              <tr>
+                <th scope="row" id="award-r2" headers="award-award">UCI Calit2 Interdisciplinary Research Teams Grant</th>
+                <td headers="award-r2 award-year">2026</td>
+                <td headers="award-r2 award-amount">$1,848</td>
+              </tr>
+              <tr>
+                <th scope="row" id="award-r3" headers="award-award">SfN Trainee Professional Development Award</th>
+                <td headers="award-r3 award-year">2025</td>
+                <td headers="award-r3 award-amount">$1,000</td>
+              </tr>
+              <tr>
+                <th scope="row" id="award-r4" headers="award-award">UCI Summer Undergraduate Research Program (SURP)</th>
+                <td headers="award-r4 award-year">2025</td>
+                <td headers="award-r4 award-amount">$1,500</td>
+              </tr>
+              <tr>
+                <th scope="row" id="award-r5" headers="award-award">UCI UROP Grant and Travel Award</th>
+                <td headers="award-r5 award-year">2025 &amp; 2026</td>
+                <td headers="award-r5 award-amount">$620 + $1,000</td>
+              </tr>
+              <tr>
+                <th scope="row" id="award-r6" headers="award-award">Cognitive Sciences Honors Program</th>
+                <td headers="award-r6 award-year">2024&ndash;2025</td>
+                <td headers="award-r6 award-amount">&mdash;</td>
+              </tr>
+              <tr>
+                <th scope="row" id="award-r7" headers="award-award">Dean's Honor List</th>
+                <td headers="award-r7 award-year">Every quarter</td>
+                <td headers="award-r7 award-amount">&mdash;</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section" aria-labelledby="skills-title">
+        <p class="eyebrow">Toolbox</p>
+        <h2 id="skills-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="card">
+            <h3><span class="icon fa-solid fa-code" aria-hidden="true"></span> Programming</h3>
+            <ul class="tags small">
+              <li>Python</li><li>MATLAB</li><li>R</li><li>SQL</li><li>PyTorch</li><li>scikit-learn</li><li>Git</li><li>Linux</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3><span class="icon fa-solid fa-magnet" aria-hidden="true"></span> Neuroimaging</h3>
+            <ul class="tags small">
+              <li>3T / 7T fMRI</li><li>GLM</li><li>ROI design</li><li>FreeSurfer</li><li>EEG</li><li>Eye tracking</li><li>Psychophysics</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3><span class="icon fa-solid fa-chart-simple" aria-hidden="true"></span> Methods</h3>
+            <ul class="tags small">
+              <li>Bayesian modeling</li><li>Deep learning</li><li>Graph &amp; hypergraph</li><li>Clustering</li><li>Nested CV</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Zexi (Tracy) Chen</p>
+    <p><a href="#main">Back to top</a></p>
+  </footer>
 </body>
 </html>

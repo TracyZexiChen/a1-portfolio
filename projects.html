@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+
+<!--
+WRITTEN BY: Tracy Zexi Chen
+EMAIL: zexic7@uci.edu
+-->
+
+<head>
+  <meta charset="utf-8">
+  <meta name="author" content="Zexi (Tracy) Chen">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected projects by Zexi (Tracy) Chen in neuroscience, machine learning and software.">
+  <title>Zexi (Tracy) Chen | Projects</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-name" href="index.html"><span class="logo-mark" aria-hidden="true">TC</span>Tracy Chen</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a class="active" href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner" aria-labelledby="page-title">
+      <div class="banner-inner">
+        <div>
+          <p class="eyebrow">Projects</p>
+          <h1 id="page-title">Things I've built</h1>
+          <p class="tagline">Course projects, team projects and side projects, from brain imaging to VR games.</p>
+        </div>
+        <img src="images/idea.svg" alt="Illustration of a glowing light bulb">
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- Filter buttons -->
+      <div class="filters" role="group" aria-label="Filter projects by topic">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="neuro" aria-pressed="false"><span class="icon fa-solid fa-brain" aria-hidden="true"></span> Neuroscience</button>
+        <button type="button" data-filter="ml" aria-pressed="false"><span class="icon fa-solid fa-microchip" aria-hidden="true"></span> Machine Learning</button>
+        <button type="button" data-filter="software" aria-pressed="false"><span class="icon fa-solid fa-laptop-code" aria-hidden="true"></span> Software &amp; Design</button>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="card project" data-topic="software ml">
+          <img class="project-img" src="images/meeting.svg" alt="Illustration of a laptop showing a slide, with sound waves coming out">
+          <div class="project-body">
+            <p class="when">Jul 2026 &ndash; Present &middot; Developer</p>
+            <h2 class="h3-like">Meeting Intelligence</h2>
+            <p>A macOS meeting agent for blind users. It captures shared screens, runs fast OCR, and uses a vision-language model to turn slides into short spoken summaries.</p>
+            <ul class="tags small">
+              <li>macOS</li><li>OCR</li><li>VLM</li><li>Accessibility</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card project" data-topic="software">
+          <img class="project-img" src="images/flow.svg" alt="Illustration of a task board with three columns and a check mark">
+          <div class="project-body">
+            <p class="when">Feb &ndash; Jun 2026 &middot; Team Lead (5 people)</p>
+            <h2 class="h3-like">FlowCrusade</h2>
+            <p>A full-stack productivity app for people with ADHD, with AI task breakdown, nested workflows and React dashboards.</p>
+            <ul class="tags small">
+              <li>React</li><li>REST API</li><li>Full-stack</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card project" data-topic="software">
+          <img class="project-img" src="images/vr.svg" alt="Illustration of a VR headset next to a magic potion bottle">
+          <div class="project-body">
+            <p class="when">Apr &ndash; Jun 2026 &middot; Co-Lead &middot; COMPSCI 118</p>
+            <h2 class="h3-like">Alchemist Escape</h2>
+            <p>An immersive VR escape room in Unity with object interaction, puzzles, triggers, music and sound feedback.</p>
+            <ul class="tags small">
+              <li>Unity</li><li>C#</li><li>VR</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card project" data-topic="ml">
+          <img class="project-img" src="images/robot.svg" alt="Illustration of a small robot using a stick as a tool">
+          <div class="project-body">
+            <p class="when">Jan &ndash; Mar 2026 &middot; Team Lead &middot; COGS 112R</p>
+            <h2 class="h3-like">Megatron Neurorobot</h2>
+            <p>A LEGO Spike Prime robot that learns to use tools with Q-learning, and has a simple internal "emotion" state that changes its behavior.</p>
+            <p class="watch"><a href="#videos-title"><span class="icon fa-solid fa-circle-play" aria-hidden="true"></span> Watch 4 demo videos</a></p>
+            <ul class="tags small">
+              <li>Reinforcement learning</li><li>Robotics</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card project" data-topic="software">
+          <img class="project-img" src="images/shop.svg" alt="Illustration of a phone showing a shopping app, a shopping bag and a magnifying glass">
+          <div class="project-body">
+            <p class="when">Spring 2025 &middot; INF 131 (Human Computer Interaction)</p>
+            <h2 class="h3-like">Analyzing the SHEIN App</h2>
+            <p>A usability study of the SHEIN shopping app: we walked through the main shopping flow, from product suggestions to "add to cart", and pointed out where users get stuck.</p>
+            <p class="watch"><a href="#videos-title"><span class="icon fa-solid fa-circle-play" aria-hidden="true"></span> Watch the video</a></p>
+            <ul class="tags small">
+              <li>UX research</li><li>HCI</li><li>Usability</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card project" data-topic="neuro">
+          <img class="project-img" src="images/fmri.svg" alt="Illustration of a brain with colored activation spots">
+          <div class="project-body">
+            <p class="when">Sep &ndash; Dec 2025 &middot; Project Lead &middot; COGS 112N</p>
+            <h2 class="h3-like">fMRI Functional Localizers</h2>
+            <p>Designed localizers for hMT+, FFA, STG and TPJ, ran preprocessing and GLM analysis, and checked the ROIs against Neurosynth maps.</p>
+            <ul class="tags small">
+              <li>fMRI</li><li>GLM</li><li>ROI analysis</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card project" data-topic="ml neuro">
+          <img class="project-img" src="images/connectivity.svg" alt="Illustration of a brain connectivity matrix and a small network graph">
+          <div class="project-body">
+            <p class="when">Feb &ndash; May 2025 &middot; Team Lead (4 people)</p>
+            <h2 class="h3-like">WiDS Datathon: ADHD &amp; Sex</h2>
+            <p>Predicted ADHD diagnosis and sex from brain connectivity with attention-based ensembles. Ranked 145th of 1,077 teams.</p>
+            <ul class="tags small">
+              <li>Deep learning</li><li>fMRI</li><li>Kaggle</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card project" data-topic="ml neuro">
+          <img class="project-img" src="images/eeg.svg" alt="Illustration of EEG brain waves under a crescent moon">
+          <div class="project-body">
+            <p class="when">Jan &ndash; Mar 2024 &middot; Team Lead &middot; COGS 108</p>
+            <h2 class="h3-like">Dream Emotion from Sleep EEG</h2>
+            <p>Extracted EEG band power with Fourier transforms and compared KNN, random forest and SVM classifiers for predicting dream emotion.</p>
+            <ul class="tags small">
+              <li>EEG</li><li>scikit-learn</li><li>Python</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+
+      <section class="section videos" aria-labelledby="videos-title">
+        <p class="eyebrow">Watch</p>
+        <h2 id="videos-title">Project Videos</h2>
+        <p class="muted">Demo videos from my <a href="https://www.youtube.com/@TracyZexiChen">YouTube channel</a>.</p>
+
+        <h3 class="video-group">Cognitive Robotics (COGS 112R)</h3>
+        <div class="video-feature">
+          <figure class="video">
+            <div class="video-frame">
+              <iframe src="https://www.youtube-nocookie.com/embed/OWVK2k9dGAs" title="Video: dance robot learning with reinforcement learning (COGS 112R lab 5)" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <figcaption>
+              <strong>Lab 5: Dancing robot with reinforcement learning</strong> (3:02)<br>
+              Our LEGO robot learning a dance with reinforcement learning.
+              <a href="https://www.youtube.com/watch?v=OWVK2k9dGAs">Open on YouTube</a>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="video-grid">
+          <figure class="video">
+            <div class="video-frame">
+              <iframe src="https://www.youtube-nocookie.com/embed/UKWWtKv8omo" title="Video: COGS 112R lab 3 demo 0" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <figcaption><strong>Lab 3 demo 0</strong> (0:18) &middot; <a href="https://www.youtube.com/watch?v=UKWWtKv8omo">YouTube</a></figcaption>
+          </figure>
+          <figure class="video">
+            <div class="video-frame">
+              <iframe src="https://www.youtube-nocookie.com/embed/fe7u8uM4hYQ" title="Video: COGS 112R lab 3 demo 1" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <figcaption><strong>Lab 3 demo 1</strong> (0:22) &middot; <a href="https://www.youtube.com/watch?v=fe7u8uM4hYQ">YouTube</a></figcaption>
+          </figure>
+          <figure class="video">
+            <div class="video-frame">
+              <iframe src="https://www.youtube-nocookie.com/embed/E3uJ-3mh3FE" title="Video: COGS 112R lab 3 demo 2" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <figcaption><strong>Lab 3 demo 2</strong> (0:24) &middot; <a href="https://www.youtube.com/watch?v=E3uJ-3mh3FE">YouTube</a></figcaption>
+          </figure>
+        </div>
+
+        <h3 class="video-group">Human Computer Interaction (INF 131)</h3>
+        <div class="video-feature">
+          <figure class="video">
+            <div class="video-frame">
+              <iframe src="https://www.youtube-nocookie.com/embed/5Yj3gDFHyLU" title="Video: analyzing the SHEIN shopping app (INF 131 project 1)" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <figcaption>
+              <strong>Project 1: Analyzing SHEIN</strong> (6:32)<br>
+              A walkthrough of the app's shopping flow and the usability problems we found.
+              <a href="https://www.youtube.com/watch?v=5Yj3gDFHyLU">Open on YouTube</a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Zexi (Tracy) Chen</p>
+    <p><a href="#main">Back to top</a></p>
+  </footer>
+
+  <script src="filter.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240">
+  <defs>
+    <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="400" height="240" fill="#fbf1e8"/>
+  <circle cx="60" cy="200" r="30" fill="#f6e3d6"/>
+  <rect x="45" y="50" width="130" height="130" rx="14" fill="#ffffff"/>
+  <circle cx="110" cy="100" r="26" fill="#8fbca8"/>
+  <path d="M65 165 L95 125 L120 150 L140 130 L160 165 Z" fill="#2d6a58"/>
+  <rect x="225" y="50" width="130" height="130" rx="14" fill="#ffffff"/>
+  <g filter="url(#soft)">
+    <circle cx="290" cy="100" r="26" fill="#8fbca8"/>
+    <path d="M245 165 L275 125 L300 150 L320 130 L340 165 Z" fill="#2d6a58"/>
+  </g>
+  <path d="M185 115 H215" stroke="#e7a77f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M205 105 L217 115 L205 125" fill="none" stroke="#e7a77f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="110" y="208" font-family="Arial, sans-serif" font-size="15" fill="#55635d" text-anchor="middle">sharp</text>
+  <text x="290" y="208" font-family="Arial, sans-serif" font-size="15" fill="#55635d" text-anchor="middle">blurred</text>
+</svg>
