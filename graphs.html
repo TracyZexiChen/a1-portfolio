@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Auditing ADHD graph priors · IEEE BIBM 2026 — Zexi (Tracy) Chen</title>
+<link rel="stylesheet" href="studies.css">
+<script defer src="studies.js"></script>
+<script defer src="audit.js"></script>
+</head>
+<body class="graphs">
+<nav><a href="index.html">Zexi (Tracy) Chen</a><a href="research.html#selected">Selected</a><a href="research.html#exp-title">Research</a><a href="mailto:zexic7@uci.edu">Email ↗</a></nav>
+<main>
+<header class="spotlight">
+<div><small>03 &nbsp; / &nbsp; IEEE BIBM 2026 &nbsp; · &nbsp; Short paper + oral presentation</small>
+<h1>Predicting ADHD<br>from <em>brain scans</em></h1>
+<p>We tested whether giving more weight to certain brain connections helped a model predict ADHD.</p>
+<a class="read" href="media/chen-bibm.pdf">Read the paper ↗</a> <a class="jump" href="#compare">Explore results ↓</a></div>
+<img src="media/connectome.svg" alt="Illustration of a network of connections, for illustration only">
+</header>
+<div class="byline"><p><strong>Zexi Chen*</strong>, Zhengtao Gui* &amp; Weining Shen<br><span>* Equal contribution · UC Irvine</span></p><a href="media/chen-audit-extended.pdf">Extended analysis ↗</a></div>
+<section class="audit">
+<div><small>01 / The question</small><h2>Differences between hospitals</h2></div>
+<div><p>If one hospital recruits mostly children with ADHD and another recruits mostly controls, a model could use differences between hospitals to predict the diagnosis.</p>
+<p>We mapped the differences in brain connectivity between the groups. The model used this map, or <em>prior</em>, to weight each connection. We then rebuilt the map after accounting for age, sex and scanning site. If a connection changed weight, we wanted to know how much of that shift could be explained by who each site recruited.</p></div>
+</section>
+<div class="cohorts">
+<small>Change in the prior after adjustment · CS<sub>var</sub></small>
+<div><a href="#hbn">Healthy Brain Network [1]</a><strong>3%</strong><span>1,213 participants · 4 sites</span><i style="--v:3%"></i></div>
+<div><a href="#adhd">ADHD-200 [2]</a><strong>48%</strong><span>768 participants · 9 sites</span><i style="--v:48%"></i></div>
+<p>In ADHD-200, we simulated labels that preserved only the differences in recruitment across sites. That alone produced a similar change of 53%.</p>
+</div>
+<p class="metric">CS<sub>var</sub> measures the squared change in the signed map relative to its original squared magnitude. Both bars use a 0–100% scale.</p>
+<section id="compare" class="audit">
+<div><small>02 / The comparison</small><h2>Testing other weights</h2></div>
+<div><p>In the Healthy Brain Network dataset, the ADHD map improved prediction compared with no map. We found no clear advantage over random weights or a map built from shuffled diagnoses.</p><p>Choose a comparison below.</p></div>
+</section>
+<div class="contrast">
+<small>Healthy Brain Network · Difference in AUC</small>
+<div class="baselines" role="group" aria-label="Comparison baseline">
+<button aria-pressed="true">No prior</button><button aria-pressed="false">Random weights</button><button aria-pressed="false">Shuffled diagnoses</button>
+</div>
+<div aria-live="polite"><strong id="estimate">+0.043</strong> <span id="interval">95% CI [+0.003, +0.082]</span>
+<div class="axis" aria-hidden="true"><i></i><div id="range"><b></b></div><span>−0.05</span><span>0</span><span>+0.05</span><span>+0.10</span></div>
+<p id="interpret">The model scored higher with the ADHD map than without it. The confidence interval is above zero.</p></div>
+</div>
+<p class="metric">The dot shows the difference in AUC between the ADHD map and the selected baseline. The line shows the 95% confidence interval from 2,000 paired bootstrap samples of participants.</p>
+<article class="story"><h2>Testing at a new site</h2><p>The improvement in HBN didn’t carry over to a new scanning site. In ADHD-200, we found no clear benefit even when we compared the map with no prior at all.</p>
+<p>My role included designing the negative controls and cross-validation procedure and presenting the paper at IEEE BIBM 2026.</p></article>
+<details class="originals"><summary>View additional figures</summary>
+<figure class="paper"><img loading="lazy" src="media/bibm-000.png" alt="Semi-synthetic calibration tests and comparison of observed and site-only changes in the prior"><figcaption>Figure 1 · Calibration with simulated labels and measured connectivity.</figcaption></figure>
+<figure class="paper"><img loading="lazy" src="media/bibm-001.png" alt="Paired bootstrap estimates for HBN and ADHD-200 across control priors"><figcaption>Figure 2 · All subject-level contrasts across both cohorts.</figcaption></figure></details>
+<section class="sources" id="sources"><h2>Data &amp; references</h2>
+<ol><li id="hbn"><a href="https://www.kaggle.com/competitions/widsdatathon2025">Healthy Brain Network · WiDS Datathon 2025 ↗</a>WiDS Worldwide, Child Mind Institute and Ann S. Bowers Women’s Brain Health Initiative. <a href="https://doi.org/10.1038/sdata.2017.181">Alexander et al. (2017)</a>.</li>
+<li id="adhd"><a href="https://preprocessed-connectomes-project.org/adhd200/">ADHD-200 · Neuro Bureau Athena pipeline ↗</a><a href="https://doi.org/10.3389/fnsys.2012.00062">ADHD-200 Consortium (2012)</a> and <a href="https://doi.org/10.1016/j.neuroimage.2016.06.034">Bellec et al. (2017)</a>.</li>
+<li><a href="media/chen-bibm.pdf">A Confound-Aware Audit of Disease-Derived Priors in Biomedical Graph Learning ↗</a>Chen, Z.*, Gui, Z.* &amp; Shen, W. IEEE BIBM 2026. Table II and Figure 2. * Equal contribution.</li></ol></section>
+</main>
+<footer><a href="research.html#selected">← Selected research</a><a href="movie-eeg.html">Movie EEG →</a></footer>
+</body></html>

@@ -1,0 +1,42 @@
+:root{--ink:#162e2c;--paper:#f5f8f5;--accent:#abe4cc}
+header{grid-template-columns:1.45fr 1fr;align-items:center;padding:48px 0}
+h1{font-size:clamp(42px,6vw,88px)}
+em{color:#23725a}
+.atlas{background:#0e1c1c;border-radius:24px;color:white;padding:clamp(14px,2.4vw,32px);margin-bottom:48px}
+.controls{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:28px}
+.controls button{font:600 16px Arial;text-transform:none;letter-spacing:0;padding:13px 4px;border-color:#ffffff38;border-radius:12px}
+.controls span{font:13px monospace;margin-left:6px;opacity:.8}
+.paper:not([hidden]){display:grid;grid-template-columns:1.9fr 1fr;align-items:center;gap:28px 4%}
+.maps,.traces{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.atlas figcaption{margin:0 0 8px;color:#d7e7e3;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap}
+figcaption span,.atlas small{font:13px/1.6 monospace;color:var(--accent)}
+.note h2{font-size:clamp(28px,2.9vw,42px);margin:14px 0 20px}
+.atlas p{color:#d6e1de;font-size:16px}
+.atlas .key{margin-top:22px;font-size:13px;color:#a2bcb6}
+.traces{grid-column:1/-1;grid-template-columns:repeat(3,1fr);border-top:1px solid #ffffff32;padding-top:24px;align-items:center}
+.traces h3{font-size:24px;margin-bottom:12px}
+.traces p{font-size:15px;max-width:32ch}
+.atlas .zoom:hover{outline:2px solid var(--accent)}
+dialog{width:min(96vw,82vh);background:#102220;color:white}
+dialog img{min-width:0}
+dialog button{margin-bottom:10px}
+.split h2,.credits h3{margin-top:14px}
+.credits p{max-width:76ch;margin-top:18px}
+@media(max-width:930px){
+.paper:not([hidden]){grid-template-columns:1fr;gap:20px}
+.note{grid-row:1}
+.note h2{margin:6px 0 10px}
+.atlas .key{margin-top:10px}
+.traces{grid-template-columns:1fr 1fr}
+.traces div{grid-column:1/-1}
+.traces p{max-width:none}
+}
+@media(max-width:740px){
+header{grid-template-columns:1fr;gap:20px;padding:32px 0}
+.controls{gap:4px;margin-bottom:16px}
+.controls button{font-size:14px;padding:10px 0}
+.controls span{display:block;margin:5px 0 0;font-size:11px}
+.maps{gap:8px}
+figcaption span{width:100%;font-size:11px}
+.traces{grid-template-columns:1fr}
+}

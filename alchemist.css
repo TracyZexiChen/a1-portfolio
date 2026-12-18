@@ -1,0 +1,36 @@
+:root{color-scheme:dark;--ink:#fff2dc;--paper:#110f0d;--accent:#f8c680;--line:#dfba803a}
+body{background:radial-gradient(ellipse at 65% 6%,#3a2619,transparent 40%),var(--paper)}
+nav{border:0}
+header{display:block;position:relative;isolation:isolate;overflow:hidden;border-radius:20px;border:1px solid var(--line);background:#140f0b url(media/alchemy-110.jpg) center 53%/cover;padding:clamp(38px,7vw,105px) 6%}
+header:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#110a06fa,#180d05be 40%,#180d0500 92%),linear-gradient(transparent 56%,#1109059c);z-index:-1}
+small{color:var(--accent);letter-spacing:.1em}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em}
+h1{font-size:clamp(48px,7vw,94px);margin:25px 0}
+em{color:var(--accent)}
+header p{max-width:34ch;text-wrap:balance}
+header a{display:inline-block;background:var(--accent);color:#251711;text-decoration:none;border-radius:30px;padding:12px 20px;font-size:15px;font-weight:600;margin-top:30px}
+header a:hover{background:#ffdfad}
+section{padding:clamp(36px,5vw,70px) 0}
+.row{flex-wrap:wrap;align-items:baseline;margin-bottom:24px}
+video{border-radius:14px;aspect-ratio:16/9;background:black}
+.chapters{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.chapters button{border:1px solid var(--line);border-radius:12px;background:#211b16;font:500 16px/1.4 'Helvetica Neue',Arial,sans-serif;text-align:left;padding:7px 7px 13px;letter-spacing:0;text-transform:none;color:var(--ink)}
+.chapters img{aspect-ratio:2.4;object-fit:cover;border-radius:7px;margin-bottom:10px}
+.chapters span{color:var(--accent);font:13px monospace;margin:0 5px}
+.chapters button:is(:hover,[aria-current=true]){border-color:var(--accent);background:#3a291c}
+a:focus-visible,button:focus-visible{outline:3px solid white;outline-offset:4px}
+.split{align-items:start;grid-template-columns:1fr 1.3fr}
+section h2{margin-top:14px}
+section p,dd{color:#d7cabb}
+.team p{margin:15px 0 32px}
+@media(max-width:900px){.chapters{grid-template-columns:1fr 1fr}}
+@media(max-width:740px){
+.split{grid-template-columns:1fr;gap:8px}
+header:before{background:linear-gradient(0deg,#100805f7,#1c1009ba 70%,#1c100948)}
+header{padding-top:110px}
+header h1{font-size:clamp(36px,9vw,58px)}
+header a{font-size:13px;padding:11px 13px}
+.chapters{gap:9px}
+.chapters button{font-size:14px}
+.chapters span{display:block;margin:0 0 2px}
+}

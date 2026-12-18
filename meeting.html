@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Meeting Intelligence — Zexi (Tracy) Chen</title>
+<link rel="stylesheet" href="studies.css">
+<link rel="stylesheet" href="meeting.css?v=5">
+<script defer src="meeting.js?v=5"></script>
+</head>
+<body>
+<nav><a href="index.html">Zexi (Tracy) Chen</a><a href="projects.html">Projects</a><a href="research.html">Research</a><a href="contact.html">Contact</a></nav>
+<main>
+<header>
+  <div class="hero-copy">
+    <small><i></i> Accessibility &nbsp; / &nbsp; macOS prototype</small>
+    <h1>Meeting <em>Intelligence</em></h1>
+    <p>Explore a shared screen by ear. Choose a section of the slide to hear its description from that direction.</p>
+  </div>
+  <svg class="ribbon" viewBox="0 0 780 390" aria-hidden="true">
+    <defs><linearGradient id="spectrum"><stop stop-color="#7975ff" stop-opacity="0"/><stop offset=".35" stop-color="#978aff"/><stop offset=".56" stop-color="#72ffec"/><stop offset=".8" stop-color="#8dacff"/><stop offset="1" stop-color="#df91ff" stop-opacity="0"/></linearGradient></defs>
+    <g fill="none" stroke="url(#spectrum)"></g>
+  </svg>
+</header>
+<figure id="demo" aria-labelledby="demo-title">
+  <div class="console">
+    <div class="toolbar">
+      <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+      <small>Spatial audio demo</small>
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15v-3a9 9 0 0 1 18 0v3M3 14h4v7H5a2 2 0 0 1-2-2zM21 14h-4v7h2a2 2 0 0 0 2-2z"/></svg>Use headphones</span>
+    </div>
+    <div class="slide">
+      <div class="row"><h2 id="demo-title">Library visits</h2><small>Monday — Friday</small></div>
+      <div class="panels" role="group" aria-label="Play a slide section">
+        <button data-part="left" aria-pressed="false">
+          <span class="tag"><kbd>1</kbd> Left</span>
+          <strong>1,200</strong>Weekly visits
+          <svg class="spark" viewBox="0 0 250 60" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#66ffda" stop-opacity=".45"/><stop offset="1" stop-color="#66ffda" stop-opacity="0"/></linearGradient></defs><path d="M0 55L62 43 125 23 187 23 250 4V60H0Z" fill="url(#fill)"/><path d="M0 55L62 43 125 23 187 23 250 4" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </button>
+        <button data-part="center" aria-pressed="false" aria-label="Center. Daily visits. Monday 120, Tuesday 180, Wednesday 270, Thursday 270, Friday 360.">
+          <span class="tag"><kbd>2</kbd> Center</span>
+          <span class="bars" aria-hidden="true">
+            <span style="--v:33.33%">120<i></i>Mon</span>
+            <span style="--v:50%">180<i></i>Tue</span>
+            <span style="--v:75%">270<i></i>Wed</span>
+            <span style="--v:75%">270<i></i>Thu</span>
+            <span style="--v:100%">360<i></i>Fri</span>
+          </span>
+        </button>
+        <button data-part="right" aria-pressed="false">
+          <span class="tag"><kbd>3</kbd> Right</span>
+          <span class="ring"><strong>30%</strong></span>Friday’s share
+        </button>
+      </div>
+    </div>
+    <div class="deck">
+      <div class="row">
+        <button data-part="overview" aria-pressed="true"><kbd>0</kbd> Overview</button>
+        <div class="rates" role="group" aria-label="Playback speed">
+          <span>Speed</span>
+          <button data-rate="1" aria-pressed="true">1×</button>
+          <button data-rate="2" aria-pressed="false">2×</button>
+          <button data-rate="3" aria-pressed="false">3×</button>
+        </div>
+        <div class="stereo" aria-hidden="true">L <span></span> R</div>
+      </div>
+      <audio preload="metadata" aria-label="Slide description" src="media/meeting-overview.mp3" controls></audio>
+      <div class="transport" hidden>
+        <button id="play" aria-label="Play description"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>
+        <div class="wave">
+          <svg viewBox="0 0 624 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <input type="range" min="0" max="1000" value="0" aria-label="Audio position">
+        </div>
+        <span id="time">0:00</span>
+      </div>
+      <p id="transcript" aria-live="polite">Library visits. Three regions. On the left, a weekly total. In the center, a bar chart. On the right, a note about Friday.</p>
+    </div>
+  </div>
+  <figcaption>Use keys 0–3 while the player has focus. Space pauses or resumes playback on the waveform. Fictional data and prerecorded speech. No screen or microphone access.</figcaption>
+</figure>
+<section class="split">
+  <div><small>Design</small><h2>Listening on demand</h2></div>
+  <div><p>A presenter says, “Look at the chart on the right.” A screen reader might read the title, bullet points and other labels before reaching the chart. By then, the conversation may have moved on.</p>
+  <p>Meeting Intelligence lets blind participants use keyboard shortcuts to jump to a region, ask what changed or stop speech immediately. In meeting mode, the same number keys bring up the current topic, the latest decision and action items.</p></div>
+</section>
+<section class="split">
+  <div><small>Developer · July 2026 – present</small><h2>My work</h2></div>
+  <div><p>Built a Python prototype for macOS. Apple Vision reads text as the screen changes. A vision-language model then groups related content and describes each region. The app positions the voice to match the region on screen.</p>
+  <p>For meeting summaries, Whisper transcribes speech locally. A language model uses the recent transcript to identify decisions and tasks.</p></div>
+</section>
+</main>
+<footer><a href="projects.html">← All projects</a><a href="contact.html">Contact →</a></footer>
+</body>
+</html>

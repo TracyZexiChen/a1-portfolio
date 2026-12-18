@@ -1,0 +1,38 @@
+.ongoing{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:24px 0 66px}
+.ongoing a{text-decoration:none}
+.ongoing img,.scene{border-radius:18px;overflow:hidden}
+.ongoing img{margin-bottom:20px;transition:transform .25s}
+.ongoing a:hover img{transform:translateY(-5px)}
+.ongoing p{margin-top:10px;max-width:44ch}
+.ongoing span{font-size:26px}
+.ongoing h3{font-size:clamp(28px,3vw,42px)}
+.ongoing a:hover span{color:#6852a8}
+.blur{--accent:#ffbf98}
+.preview header{grid-template-columns:1.1fr 1fr;gap:5%;align-items:center;padding:clamp(42px,7vw,102px) 0}
+.preview h1{font-size:clamp(62px,7.6vw,104px);line-height:.96;margin:8px 0 25px}
+.preview h1 em{display:block}
+@media(min-width:851px){.gaze.preview h1{font-size:clamp(53px,6.1vw,78px)}}
+.preview header p{max-width:34ch}
+.scene{position:relative;background:#252544}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.soft{filter:blur(2px);transform:scale(1.09)}
+.controls{display:flex;align-items:center;gap:14px;margin:15px 0 0;font-size:14px}
+.controls input{flex:1;min-width:0;accent-color:#943e36;cursor:pointer}
+.controls button{border-color:var(--line);text-transform:none;font:14px Arial;letter-spacing:0}
+.preview figcaption{font-size:13px;margin-top:9px}
+.preview .split{align-items:start;grid-template-columns:2fr 3fr}
+.preview .split p{max-width:54ch;font-size:19px}
+.preview .split small{display:block;margin-bottom:15px;color:#555664}
+.preview .sources{margin:0;padding:32px 0;font-size:15px}
+.preview .sources small{display:block;margin-bottom:12px}
+@media(max-width:850px){
+.preview header,.preview .split,.ongoing{grid-template-columns:1fr;gap:30px}
+.preview h1{font-size:clamp(48px,10vw,72px)}
+.preview h1 em{display:inline}
+.preview .split h2{margin-bottom:0}
+.ongoing{margin-bottom:44px;gap:38px}
+}
+.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.comparison small{display:block;margin-bottom:10px;font-size:clamp(10px,1vw,12px)}
+.comparison img{aspect-ratio:1;object-fit:cover;object-position:60% center;transform:scale(1.09)}
+.blur .sources{line-height:2}

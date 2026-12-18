@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Dream Emotion from Sleep EEG — Zexi (Tracy) Chen</title>
+<link rel="stylesheet" href="studies.css">
+<link rel="stylesheet" href="dream.css">
+<script defer src="studies.js"></script>
+</head>
+<body>
+<nav><a href="index.html">Zexi (Tracy) Chen</a><a href="projects.html">Projects</a><a href="research.html">Research</a><a href="contact.html">Contact</a></nav>
+<main>
+<header>
+  <div><span class="label">COGS 108 · UC Irvine · 2024</span>
+  <h1>Dream Emotion<br><em>from Sleep EEG</em></h1></div>
+  <p>Can brain activity during REM sleep tell us how a dream felt? We paired EEG recordings with 326 dream reports from 38 people and compared three models.</p>
+</header>
+<div class="night">
+  <div class="intro">
+    <small>Five-fold cross-validation</small>
+    <h2>Which dreams were easier to classify?</h2>
+    <p>All three models scored highest on neutral dreams and lowest on positive ones. The support vector machine had the highest score in each category.</p>
+  </div>
+  <div>
+    <div class="choices" role="group" aria-label="Compare classifiers">
+      <button aria-pressed="true">SVM</button>
+      <button aria-pressed="false">Random forest</button>
+      <button aria-pressed="false">KNN</button>
+    </div>
+    <div aria-live="polite" aria-atomic="true">
+      <h3>Support vector machine</h3>
+      <div class="score">Positive <i style="--value:43.3%"></i><b>43.3%</b></div>
+      <div class="score">Neutral <i style="--value:54%"></i><b>54.0%</b></div>
+      <div class="score">Negative <i style="--value:48%"></i><b>48.0%</b></div>
+    </div>
+    <p class="legend">Accuracy by dream rating · 0–100%</p>
+  </div>
+</div>
+<section class="split">
+  <div><small>01 &nbsp; / &nbsp; Dream reports</small><h2>From a movie to a mood</h2></div>
+  <div><p>In the DEED study, participants watched a positive, neutral or negative movie before bed. Researchers woke them during REM sleep and asked how their dream felt.</p>
+  <p>The dreamer’s own rating gave us the label. A person could watch a sad movie and still report a happy dream. We grouped ratings of 1–2 as negative, 3 as neutral and 4–5 as positive. We excluded entries with no dream report.</p></div>
+</section>
+<div class="plots paper">
+  <figure><img src="media/dream/spectrum.png" alt="Power spectra for six EEG channels from participant 0021"><figcaption><strong>One participant, six electrodes.</strong> The curves overlap in pairs. That led us to ask whether keeping each pair separate would improve predictions.</figcaption></figure>
+  <figure><img src="media/dream/bands.png" alt="Power in five bands grouped by movie type and colored by dream rating"><figcaption><strong>Movie type and dream rating.</strong> Each group of bars represents one type of movie. The colors show how people rated their dreams. The tallest bars are in the slowest band, delta.</figcaption></figure>
+</div>
+<section class="split">
+  <div><small>02 &nbsp; / &nbsp; EEG features</small><h2>Does electrode location help?</h2></div>
+  <div><p>We first averaged signal power across six electrodes for each of five frequency bands, from delta to gamma. Then we ran the support vector machine again, keeping separate averages for three electrode pairs (F3/F4, FT7/FT8 and T7/T8).</p>
+  <p>The positive score rose from 43.3% to 44.5%, the negative score fell from 48.0% to 45.5%, and neutral stayed at 54.0%. Keeping more spatial detail didn’t consistently help.</p></div>
+</section>
+<aside>
+  <h3>What if we group happy and unhappy dreams together?</h3>
+  <p>For this comparison, both counted as emotional dreams. The SVM score for the combined group fell from <strong>61.9% to 58.6%</strong> when we split the electrodes into pairs. These scores apply only to the combined group. With 38 participants and uneven group sizes, we can’t tell how well the models would work for a new dreamer.</p>
+  <details class="paper"><summary>Original results tables</summary>
+    <figure><figcaption>All six electrodes averaged together</figcaption><img loading="lazy" src="media/dream/models.png" alt="Original five-fold accuracy table for KNN, random forest and SVM"></figure>
+    <figure><figcaption>SVM with three electrode pairs</figcaption><img loading="lazy" src="media/dream/pairs.png" alt="SVM scores for positive, negative, neutral and combined groups with paired electrodes"></figure>
+  </details>
+</aside>
+<section class="split">
+  <div><small>Team lead</small><h2>My contribution</h2></div>
+  <div><p>Helped frame the research question, wrote analysis code and made figures comparing EEG power and model performance. Also contributed to writing and revising the report.</p>
+  <p>With Alyssa G. Mendoza, Una Santos, Cavan Schraner, Qian Ying Wong, Ashley Ha and Jane Wong.</p></div>
+</section>
+<div class="credits"><small>Dataset</small>
+  <p>Zheng et al. (2022). <a href="https://doi.org/10.21203/rs.3.rs-2129961/v1">DEED: A Multimodel Dataset for Dream Emotion Classification ↗</a> Research Square preprint.</p>
+</div>
+</main>
+<footer><a href="projects.html">← All projects</a><a href="fmri.html">fMRI Functional Localizers →</a></footer>
+<script>
+const models = [
+  ['Support vector machine',43.3,54,48],
+  ['Random forest',30.5,51.3,43.1],
+  ['K-nearest neighbors',37.1,49.3,45.6]
+];
+const choices = document.querySelectorAll('.choices button');
+choices.forEach((button,index) => button.addEventListener('click', () => {
+  choices.forEach(item => item.setAttribute('aria-pressed',item===button));
+  const [name,...scores] = models[index];
+  document.querySelector('.night h3').textContent = name;
+  document.querySelectorAll('.score').forEach((row,i) => {
+    const value = scores[i].toFixed(1)+'%';
+    row.querySelector('i').style.setProperty('--value',value);
+    row.querySelector('b').textContent = value;
+  });
+}));
+</script>
+</body>
+</html>

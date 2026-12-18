@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Heart rate and breathing during working memory — Zexi (Tracy) Chen</title>
+<link rel="stylesheet" href="studies.css">
+<link rel="stylesheet" href="pulse.css">
+<script defer src="pulse.js"></script>
+</head>
+<body>
+<nav><a href="index.html">Zexi (Tracy) Chen</a><a href="research.html#selected">Selected</a><a href="research.html#candy">Research</a><a href="mailto:zexic7@uci.edu">Email ↗</a></nav>
+<main>
+<header>
+  <div><span class="label">CANDY Lab · Summer 2026</span><h1>Heart rate<br> <em>&amp; breathing</em></h1></div>
+  <p>A study of heart rate and breathing during a working memory task and at rest.</p>
+</header>
+<figure class="block">
+  <div class="row"><small>Working memory · N-back</small><small>One block of four</small></div>
+  <div class="timeline" aria-label="60 seconds of N-back, 7 seconds to rate fatigue, 30 seconds of rest, then another 7-second rating">
+    <span>N-back</span><span>1</span><span>Rest</span><span>2</span>
+  </div>
+  <div class="row"><span>0 s</span><span>104 s</span></div>
+  <p>After the task and again after resting, participants rated how mentally tired they felt.</p>
+</figure>
+<article class="story">
+  <h2>What I measured</h2>
+  <p>Participants compared each item with the one they saw one, two or three steps earlier. I aligned their pulse and breathing recordings to the start of each task block.</p>
+  <p>The analysis compared heart rate, time between beats, breathing rate and breathing variability across three difficulty levels and rest.</p>
+  <h2>The team’s study</h2>
+  <p>Our team studied how mental effort affects blood flow and energy use in the brain. We measured blood flow with MRI and analyzed glucose use in separate PET datasets. I focused on heart rate and breathing during the memory task.</p>
+  <p class="credit">Related work · OHBM abstract draft<br>Joonhee Leo Lee, Zexi Chen et al. <em>Revisiting the stability of cerebral physiology: impact of mental activity on global arterial flow and metabolism.</em></p>
+</article>
+<article class="story">
+  <h2>Checking for missed beats</h2>
+  <p>Before comparing blocks, I checked the optical pulse signal (PPG). A long gap between markers could mean the heart slowed down. It could also mean the software missed a peak.</p>
+</article>
+<figure>
+  <div class="monitor" data-state="missed">
+    <div class="row"><small>Pulse waveform · PPG</small><small>Synthetic example</small></div>
+    <svg viewBox="0 0 900 230" role="img" aria-label="Seven simulated pulses, with the middle peak highlighted for review">
+      <defs>
+        <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#95d9ce" stroke-opacity=".22"/></pattern>
+        <path id="wave" d="M0 176 C16 176 19 54 34 54 C48 54 55 129 66 126 S77 99 88 132 S105 176 120 176" fill="none" stroke="#86ead7" stroke-width="3"/>
+        <g id="beat"><use href="#wave"/><circle cx="34" cy="54" r="7" fill="#92ffe1" stroke="#113034" stroke-width="3"/></g>
+      </defs>
+      <rect width="900" height="210" fill="url(#grid)"/>
+      <g transform="translate(56 0)">
+        <use href="#beat"/><use href="#beat" x="120"/><use href="#beat" x="240"/>
+        <use href="#wave" x="360"/><use href="#beat" x="480"/><use href="#beat" x="600"/><use href="#beat" x="720"/>
+      </g>
+      <path d="M330 197v10h240v-10" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="450" cy="54" r="18" class="halo" stroke-width="3" fill="none" stroke-dasharray="5 4"/>
+      <g class="added"><circle cx="450" cy="54" r="7" fill="#92ffe1"/><path d="M450 197v10" stroke="white" stroke-width="2"/></g>
+      <rect class="excluded" x="393" width="115" height="190" rx="7" fill="#b2bafa" fill-opacity=".3" stroke="#ced2ff" stroke-dasharray="6"/>
+    </svg>
+    <div class="readout" aria-live="polite">
+      <div><small>Marked interval</small><strong id="interval">1.60 s</strong></div>
+      <p id="explanation">The detector missed a peak, so two intervals appear as one.</p>
+    </div>
+    <div class="choices" role="group" aria-label="Compare peak review decisions">
+      <button data-mode="missed" aria-pressed="true">Missed peak</button>
+      <button data-mode="fixed" aria-pressed="false">Add peak</button>
+      <button data-mode="excluded" aria-pressed="false">Exclude segment</button>
+    </div>
+  </div>
+  <figcaption>Dots mark detected peaks on a simulated pulse trace.</figcaption>
+</figure>
+<article class="story">
+<h2>Changes to the MATLAB editor</h2>
+<p>Two additions to the lab’s MATLAB editor let reviewers leave notes and flag noisy sections. The code skips any interval that crosses a flagged section when calculating the average.</p>
+
+<p class="credit">CANDY Lab · Martinos Center for Biomedical Imaging<br>Summer Intern &amp; Research Assistant · Advisor: Dr. Jingyuan Chen</p>
+</article>
+<a class="entry" href="physiology.html"><h3>Physiology across the day</h3><p>More from my time at CANDY Lab</p><span>↗</span></a>
+</main>
+<footer><a href="research.html#candy">← CANDY Lab</a><a href="research.html#selected">Selected research →</a></footer>
+</body>
+</html>

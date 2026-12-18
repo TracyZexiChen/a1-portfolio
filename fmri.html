@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>fMRI Functional Localizers — Zexi (Tracy) Chen</title>
+<link rel="stylesheet" href="studies.css">
+<link rel="stylesheet" href="fmri.css">
+<script defer src="studies.js"></script>
+</head>
+<body>
+<nav><a href="index.html">Zexi (Tracy) Chen</a><a href="projects.html">Projects</a><a href="research.html">Research</a><a href="contact.html">Contact</a></nav>
+<main>
+<header>
+  <div><span class="label">UC Irvine · COGS 112N · Fall 2025</span>
+    <h1>fMRI Functional<br><em>Localizers</em></h1></div>
+  <p>Where does the brain respond to movement, faces, speech and social cues? We compared pairs of conditions in fMRI scans from three adults.</p>
+</header>
+<div class="atlas">
+  <div class="controls" role="group" aria-label="Choose a task">
+    <button aria-controls="motion-panel" aria-pressed="true">Motion <span>hMT+</span></button>
+    <button aria-controls="faces-panel" aria-pressed="false">Faces <span>FFA</span></button>
+    <button aria-controls="speech-panel" aria-pressed="false">Speech <span>STG</span></button>
+    <button aria-controls="social-panel" aria-pressed="false">Social <span>TPJ</span></button>
+  </div>
+  <article id="motion-panel" class="paper" >
+    <div class="maps">
+      <figure><figcaption>Left hemisphere <span>−41, −71, 0</span></figcaption>
+        <img src="media/localizers/motion-left.png" alt="Left hMT+ group activation map in three planes"></figure>
+      <figure><figcaption>Right hemisphere <span>47, −65, 0</span></figcaption>
+        <img src="media/localizers/motion-right.png" alt="Right hMT+ group activation map in three planes"></figure>
+    </div>
+    <div class="note"><small>Visual motion · hMT+</small>
+      <h2>Moving dots vs. stationary dots</h2><p>Dots expanded outward or contracted toward the center. Both hemispheres showed a clear response to motion in hMT+, a region involved in processing visual movement.</p>
+      <p class="key">Group maps · Talairach coordinates in mm<br>Select any figure to enlarge it.</p>
+    </div>
+    <div class="traces">
+      <div><h3>One run over time</h3><p>The white line tracks the fMRI signal. It rose as the dots moved (green) and fell when they stopped (red).</p></div>
+      <figure><figcaption>Left hMT+</figcaption><img loading="lazy" src="media/localizers/motion-left-trace.png" alt="Left hMT+ signal during the motion task"></figure>
+      <figure><figcaption>Right hMT+</figcaption><img loading="lazy" src="media/localizers/motion-right-trace.png" alt="Right hMT+ signal during the motion task"></figure>
+    </div>
+  </article>
+  <article id="faces-panel" class="paper" hidden>
+    <div class="maps">
+      <figure><figcaption>Left hemisphere <span>−36, −39, −18</span></figcaption>
+        <img src="media/localizers/faces-left.png" alt="Left FFA group activation map in three planes"></figure>
+      <figure><figcaption>Right hemisphere <span>39, −22, −14</span></figcaption>
+        <img src="media/localizers/faces-right.png" alt="Right FFA group activation map in three planes"></figure>
+    </div>
+    <div class="note"><small>Fusiform face area · FFA</small>
+      <h2>Faces vs. other images</h2><p>Participants saw faces interspersed with images of objects, body parts and places. Both sides of the fusiform gyrus responded more to faces. The cluster was larger on the left.</p>
+      <p class="key">Group maps · Talairach coordinates in mm<br>Select any figure to enlarge it.</p>
+    </div>
+    <div class="traces">
+      <div><h3>One run over time</h3><p>The white line shows the fMRI signal. Look for the peaks during blocks of adult faces (red) and children’s faces (light green).</p></div>
+      <figure><figcaption>Left FFA</figcaption><img loading="lazy" src="media/localizers/faces-left-trace.png" alt="Left FFA signal during the faces task"></figure>
+      <figure><figcaption>Right FFA</figcaption><img loading="lazy" src="media/localizers/faces-right-trace.png" alt="Right FFA signal during the faces task"></figure>
+    </div>
+  </article>
+  <article id="speech-panel" class="paper" hidden>
+    <div class="maps">
+      <figure><figcaption>Left hemisphere <span>−53, −11, −7</span></figcaption>
+        <img src="media/localizers/speech-left.png" alt="Left STG group activation map in three planes"></figure>
+      <figure><figcaption>Right hemisphere <span>56, −1, −4</span></figcaption>
+        <img src="media/localizers/speech-right.png" alt="Right STG group activation map in three planes"></figure>
+    </div>
+    <div class="note"><small>Superior temporal gyrus · STG</small>
+      <h2>Speech vs. scrambled speech</h2><p>Participants listened to speech and scrambled versions of the recordings. The left STG showed a clear response to speech. The smaller cluster on the right was sensitive to the statistical threshold.</p>
+      <p class="key">Group maps · Talairach coordinates in mm<br>Select any figure to enlarge it.</p>
+    </div>
+    <div class="traces">
+      <div><h3>One run over time</h3><p>The white line shows the fMRI signal. On the left, the signal followed the switch between speech (red) and scrambled speech (green) more closely.</p></div>
+      <figure><figcaption>Left STG</figcaption><img loading="lazy" src="media/localizers/speech-left-trace.png" alt="Left STG signal during the speech task"></figure>
+      <figure><figcaption>Right STG</figcaption><img loading="lazy" src="media/localizers/speech-right-trace.png" alt="Right STG signal during the speech task"></figure>
+    </div>
+  </article>
+  <article id="social-panel" class="paper" hidden>
+    <div class="maps">
+      <figure><figcaption>Left hemisphere <span>−48, −40, 19</span></figcaption>
+        <img src="media/localizers/social-left.png" alt="Left TPJ group activation map in three planes"></figure>
+      <figure><figcaption>Right hemisphere <span>44, −44, 19</span></figcaption>
+        <img src="media/localizers/social-right.png" alt="Right TPJ group activation map in three planes"></figure>
+    </div>
+    <div class="note"><small>Temporoparietal junction · TPJ</small>
+      <h2>Social vs. mechanical motion</h2><p>In silent animations, simple shapes appeared to interact or moved like parts of a machine. The response to social interactions was easier to see in the right TPJ.</p>
+      <p class="key">Group maps · Talairach coordinates in mm<br>Select any figure to enlarge it.</p>
+    </div>
+    <div class="traces">
+      <div><h3>One run over time</h3><p>The white line shows the fMRI signal. The right side showed a clearer difference between social (red) and mechanical (green) blocks.</p></div>
+      <figure><figcaption>Left TPJ</figcaption><img loading="lazy" src="media/localizers/social-left-trace.png" alt="Left TPJ signal during the social task"></figure>
+      <figure><figcaption>Right TPJ</figcaption><img loading="lazy" src="media/localizers/social-right-trace.png" alt="Right TPJ signal during the social task"></figure>
+    </div>
+  </article>
+</div>
+<section class="split">
+  <div><small>My role · Project lead</small><h2>From scans to maps</h2></div>
+  <div><p>A localizer uses a simple comparison to find a brain region. For example, showing the same dots moving and standing still helps isolate the response to motion.</p>
+  <p>Processed the scans in BrainVoyager, fit general linear models and compared the locations of the response clusters with maps from <a href="https://neurosynth.org/">Neurosynth</a>.</p>
+  <p>For each task, we combined five runs from three participants in a fixed-effects model. The maps describe this sample. Each task used a different statistical threshold, so the colors can’t tell us which task produced the strongest response.</p></div>
+</section>
+<section class="credits">
+  <small>Team and data</small>
+  <h3>Tracy Chen, Ningyi Ma, Cecilia Qiu &amp; Vanessa Wu</h3>
+  <p>Figures 1–4 from our final report for <cite>Introduction to fMRI Research</cite>, UC Irvine, December 2025. The scans came from a 3T MRI study at Carnegie Mellon University.</p>
+</section>
+</main>
+<footer><a href="projects.html">← All projects</a><a href="research.html">Research →</a></footer>
+<script>
+const controls = document.querySelectorAll('.controls button');
+controls.forEach(button => button.addEventListener('click', () => {
+  controls.forEach(item => {
+    item.setAttribute('aria-pressed', item === button);
+    document.getElementById(item.getAttribute('aria-controls')).hidden = item !== button;
+  });
+}));
+</script>
+</body>
+</html>

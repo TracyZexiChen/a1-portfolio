@@ -18,13 +18,14 @@ EMAIL: zexic7@uci.edu
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="gallery.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header">
     <div class="header-inner">
-      <a class="site-name" href="index.html"><span class="logo-mark" aria-hidden="true">TC</span>Tracy Chen</a>
+      <a class="site-name" href="index.html"><span class="logo-mark" aria-hidden="true">TC</span>Zexi (Tracy) Chen</a>
       <nav class="main-nav" aria-label="Main navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -41,8 +42,8 @@ EMAIL: zexic7@uci.edu
     <section class="page-banner" aria-labelledby="page-title">
       <div class="banner-inner">
         <div>
-          <p class="eyebrow">Research</p>
-          <h1 id="page-title">Labs, papers &amp; talks</h1>
+          <p class="eyebrow">Projects, papers &amp; talks</p>
+          <h1 id="page-title">Research portfolio</h1>
         </div>
         <img src="images/fmri.svg" alt="Illustration of a brain with colored activation spots">
       </div>
@@ -53,14 +54,28 @@ EMAIL: zexic7@uci.edu
       <aside class="toc" aria-label="On this page">
         <p class="toc-title">On this page</p>
         <ul>
+          <li><a href="#selected"><span class="icon fa-solid fa-film" aria-hidden="true"></span>Selected Research</a></li>
           <li><a href="#exp-title"><span class="icon fa-solid fa-flask" aria-hidden="true"></span>Experience</a></li>
-          <li><a href="#pub-title"><span class="icon fa-solid fa-book-open" aria-hidden="true"></span>Publications</a></li>
+          <li><a href="#pub-title"><span class="icon fa-solid fa-book-open" aria-hidden="true"></span>Papers and manuscripts</a></li>
           <li><a href="#talks-title"><span class="icon fa-solid fa-person-chalkboard" aria-hidden="true"></span>Talks &amp; Posters</a></li>
           <li><a href="#teach-title"><span class="icon fa-solid fa-chalkboard-user" aria-hidden="true"></span>Teaching</a></li>
         </ul>
       </aside>
 
       <div class="content">
+        <section class="section" id="selected" aria-labelledby="selected-title">
+          <h2 id="selected-title">Selected Research</h2>
+          <div class="study-grid">
+            <a href="movie-eeg.html"><img src="media/stage.jpg" alt="">
+              <span>EEG · Natural vision</span><strong>Movie EEG ↗</strong></a>
+            <a href="eyes.html"><img src="media/speaker.jpg" alt="">
+              <span>Optics · VideoMAE</span><strong>Through 167 Eyes ↗</strong></a>
+            <a href="graphs.html"><img src="media/connectome.svg" alt="">
+              <span>IEEE BIBM 2026 · Oral presentation</span><strong>Biomedical graph learning ↗</strong></a>
+          </div>
+          <p class="study-links">In progress &nbsp; <a href="gaze.html">Where viewers look ↗</a> &nbsp; <a href="blur.html">Optical blur and AI ↗</a></p>
+        </section>
+
         <!-- Research experience -->
         <section class="section" aria-labelledby="exp-title">
           <h2 id="exp-title">Research Experience</h2>
@@ -73,23 +88,26 @@ EMAIL: zexic7@uci.edu
                 </div>
                 <p class="sub">Research Assistant &middot; Advisor: Dr. Cherlyn J. Ng</p>
                 <ul>
-                  <li>Studying how vision-language models hold up under realistic optical blur (defocus, astigmatism), with a focus on uncertainty and representation shifts.</li>
-                  <li>Mentoring two undergraduates on a resting-state EEG study of short-term blur adaptation; designing a follow-up fMRI study.</li>
+                  <li>Compare model responses to blurred images with human EEG and fMRI responses to clear images.</li>
+                  <li>Mentor three undergraduates on a study of blur adaptation during movies. Write the experiment code and collect and analyze EEG data.</li>
+                  <li>Modeled 64-channel movie EEG using temporal response functions and developed a method to compare gaze and EEG synchrony across viewers.</li>
                 </ul>
+                <p><a href="movie-eeg.html">Movie EEG ↗</a> · <a href="gaze.html">Gaze synchrony ↗</a> · <a href="blur.html">Optical blur ↗</a></p>
               </article>
             </li>
             <li>
               <article class="card">
                 <div class="card-top">
-                  <h3>CANDY Lab, Martinos Center (MGH / Harvard Medical School)</h3>
-                  <span class="when">Summer 2026</span>
+                  <h3 id="candy">CANDY Lab, Martinos Center (MGH / Harvard Medical School)</h3>
+                  <span class="when">Jun &ndash; Nov 2026</span>
                 </div>
-                <p class="sub">Summer Research Intern &middot; Advisor: Dr. Jingyuan Chen</p>
+                <p class="sub">Summer Intern &amp; Research Assistant &middot; Advisor: Dr. Jingyuan Chen</p>
                 <ul>
-                  <li>Processed cardiac and respiratory recordings from several fMRI studies and set up quality-control checks.</li>
-                  <li>Built a reusable MATLAB pipeline that handles different sampling rates, run structures and missing scanner triggers.</li>
-                  <li>Tested time-of-day effects on heart rate, HRV and resting-state fMRI.</li>
+                  <li>Compared heart rate and breathing during a working memory task and at rest.</li>
+                  <li>Adapted the lab’s MATLAB tools to handle different sampling rates, scan protocols and missing scanner triggers.</li>
+                  <li>Examined how heart rate, heart rate variability and resting-state fMRI signals varied by time of day.</li>
                 </ul>
+                <p><a href="pulse.html">Heart rate and breathing ↗</a> · <a href="physiology.html">Physiology across the day ↗</a></p>
               </article>
             </li>
             <li>
@@ -98,11 +116,12 @@ EMAIL: zexic7@uci.edu
                   <h3>Shen Lab, UC Irvine</h3>
                   <span class="when">Jan 2025 &ndash; Jul 2026</span>
                 </div>
-                <p class="sub">Undergraduate Researcher &middot; Advisor: Dr. Weining Shen</p>
+                <p class="sub">Research Assistant &middot; Advisor: Dr. Weining Shen</p>
                 <ul>
-                  <li>Studied family-context drivers of ADHD brain connectivity using autoencoders and deep embedded clustering.</li>
-                  <li>Built pairwise and hypergraph models with nested cross-validation and confound-aware analyses.</li>
+                  <li>Studied how family circumstances relate to brain connectivity in ADHD using autoencoders and clustering.</li>
+                  <li>Tested graph and hypergraph models using nested cross-validation and checked for confounding factors.</li>
                 </ul>
+                <p><a href="graphs.html">Graph priors ↗</a></p>
               </article>
             </li>
             <li>
@@ -111,11 +130,12 @@ EMAIL: zexic7@uci.edu
                   <h3>MesoVision Lab, Martinos Center (MGH / Harvard Medical School)</h3>
                   <span class="when">Summer 2025</span>
                 </div>
-                <p class="sub">Visiting Student &middot; Advisor: Dr. Shahin Nasr</p>
+                <p class="sub">Summer Intern &middot; Advisor: Dr. Shahin Nasr</p>
                 <ul>
-                  <li>Measured fovea-centered functional architecture in control, anisometropia and strabismus groups using 3T and 7T resting-state fMRI.</li>
-                  <li>Used graph and hypergraph measures to compare network organization across visual-field regions and groups.</li>
+                  <li>Analyzed 3T and 7T resting-state fMRI data from control, anisometropia and strabismus groups.</li>
+                  <li>Used graph and hypergraph measures to study how connectivity varies from central to peripheral vision.</li>
                 </ul>
+                <p><a href="fovea.html">Visual cortex connectivity ↗</a> · <a href="media/chen-vss-2026.pdf">VSS poster (PDF) ↗</a></p>
               </article>
             </li>
             <li>
@@ -126,15 +146,16 @@ EMAIL: zexic7@uci.edu
                 </div>
                 <p class="sub">Research Assistant &amp; Honors Researcher &middot; Advisor: Dr. Megan Peters</p>
                 <ul>
-                  <li>Designed a 2 &times; 2 &times; 7 psychophysics experiment on confidence and accuracy across visual-field locations.</li>
-                  <li>Ran participant sessions and analyzed behavioral and eye-tracking data in MATLAB.</li>
+                  <li>Designed a 2 × 2 × 7 experiment to compare confidence and accuracy across the visual field.</li>
+                  <li>Ran sessions with 15 participants. Analyzed responses and eye movements in MATLAB for the 13 included in the final sample.</li>
                 </ul>
+                <p><a href="confidence.html">Confidence and accuracy ↗</a> · <a href="confidence.html#poster">View poster ↗</a></p>
                 <figure class="video in-card">
                   <div class="video-frame">
                     <iframe src="https://www.youtube-nocookie.com/embed/oADQ9XC2NA8" title="Video: my UROP project talk on confidence and accuracy across the visual field" loading="lazy" allowfullscreen></iframe>
                   </div>
                   <figcaption>
-                    <strong>UROP project video</strong> (3:02) &middot; same topic as my honors thesis: a 2-alternative forced choice luminance task where participants also rate their confidence.
+                    <strong>UROP project video</strong> (3:02) &middot; In my honors study, participants judged brightness and rated their confidence.
                     <a href="https://www.youtube.com/watch?v=oADQ9XC2NA8">Open on YouTube</a>
                   </figcaption>
                 </figure>
@@ -145,33 +166,33 @@ EMAIL: zexic7@uci.edu
 
         <!-- Publications -->
         <section class="section" aria-labelledby="pub-title">
-          <h2 id="pub-title">Publications</h2>
+          <h2 id="pub-title">Papers and manuscripts</h2>
           <ol class="pub-list" reversed>
             <li>
-              <span class="pub-title">A confound-aware audit of disease-derived priors in biomedical graph learning.</span><br>
-              <strong>Chen, Z.</strong>, Gui, Z., &amp; Shen, W. (2026).
-              <em>IEEE International Conference on Bioinformatics and Biomedicine (BIBM)</em>, short paper.
+              <a class="pub-title" href="graphs.html">A confound-aware audit of disease-derived priors in biomedical graph learning. ↗</a><br>
+              <strong>Chen, Z.*</strong>, Gui, Z.*, &amp; Shen, W. (2026). <small>* Equal contribution.</small>
+              <em>IEEE International Conference on Bioinformatics and Biomedicine (BIBM)</em>
               <span class="badge green">Short paper &middot; Oral presentation, Dec 2026</span>
             </li>
             <li>
               <span class="pub-title">Accuracy is not discovery: The representable&ndash;unreached gap in learned sparse graph lifting.</span><br>
               <strong>Chen, Z.</strong>, Gui, Z., Zhao, C., &amp; Shen, W. (2026).
-              <span class="badge">In preparation</span>
+              <span class="badge">Submitted to TMLR</span>
             </li>
             <li>
-              <span class="pub-title">Evaluating self-consistency from incomplete logs: Sharp bounds and exact finite-pool estimation.</span><br>
-              Gui, Z., <strong>Chen, Z.</strong>, &amp; Shen, W. (2026). Submitted to <em>AISTATS 2027</em>.
-              <span class="badge">Submitted</span>
+              <span class="pub-title">Which Answers Agree? Evaluating Self-Consistency from Incomplete Logs.</span><br>
+              Gui, Z., <strong>Chen, Z.</strong>, &amp; Shen, W. (2026).
+              <span class="badge">Submitted to AISTATS 2027</span>
             </li>
             <li>
               <span class="pub-title">How many benchmark answers must change? Reinterpretation budgets for model comparison.</span><br>
-              Gui, Z., <strong>Chen, Z.</strong>, &amp; Shen, W. (2026). Submitted to <em>AISTATS 2027</em>.
-              <span class="badge">Submitted</span>
+              Gui, Z., <strong>Chen, Z.</strong>, &amp; Shen, W. (2026).
+              <span class="badge">Submitted to AISTATS 2027</span>
             </li>
             <li>
               <span class="pub-title">V1 fovea-centric functional architecture in humans with neurotypical and amblyopic vision.</span><br>
               <strong>Chen, Z.</strong>, Schmidt, M. E., Nasr, S., Ng, C. J., &amp; Ts'o, D. (2026).
-              <span class="badge">In preparation</span>
+              <span class="badge">Journal of Vision abstract accepted · Manuscript in preparation</span>
             </li>
           </ol>
         </section>
@@ -201,7 +222,7 @@ EMAIL: zexic7@uci.edu
                   <td headers="talk-r2 talk-date">May 2026</td>
                   <th scope="row" id="talk-r2" headers="talk-title">V1 fovea-centric functional architecture in humans with neurotypical and amblyopic vision</th>
                   <td headers="talk-r2 talk-venue">Vision Sciences Society (VSS), St. Pete Beach, FL</td>
-                  <td headers="talk-r2 talk-type"><span class="badge green">Poster</span></td>
+                  <td headers="talk-r2 talk-type"><a href="fovea.html#poster">Poster ↗</a></td>
                 </tr>
                 <tr>
                   <td headers="talk-r3 talk-date">May 2026</td>
@@ -225,7 +246,7 @@ EMAIL: zexic7@uci.edu
                   <td headers="talk-r6 talk-date">May 2025</td>
                   <th scope="row" id="talk-r6" headers="talk-title">Confidence and accuracy at intercardinal visual field locations</th>
                   <td headers="talk-r6 talk-venue">UCI UROP &amp; Honors Symposia, Irvine, CA</td>
-                  <td headers="talk-r6 talk-type"><span class="badge green">Poster</span></td>
+                  <td headers="talk-r6 talk-type"><a href="confidence.html#poster">Poster ↗</a></td>
                 </tr>
                 <tr>
                   <td headers="talk-r7 talk-date">Aug 2024</td>
@@ -245,7 +266,7 @@ EMAIL: zexic7@uci.edu
             <article class="card">
               <div class="card-top">
                 <h3>Reader, COGS 10C Statistical Models</h3>
-                <span class="when">Jan 2026 &ndash; Present</span>
+                <span class="when">Winter &amp; Spring</span>
               </div>
               <p class="sub">UC Irvine</p>
               <p>Grade assignments and give feedback on statistical reasoning.</p>
@@ -253,10 +274,10 @@ EMAIL: zexic7@uci.edu
             <article class="card">
               <div class="card-top">
                 <h3>Reader, ICS 139W Critical Writing on IT</h3>
-                <span class="when">Jan 2026 &ndash; Present</span>
+                <span class="when">Fall &amp; Winter</span>
               </div>
               <p class="sub">UC Irvine</p>
-              <p>Grade assignments and give feedback on technical writing.</p>
+              <p>Review technical writing for clarity and structure.</p>
             </article>
             <article class="card">
               <div class="card-top">
@@ -264,7 +285,7 @@ EMAIL: zexic7@uci.edu
                 <span class="when">Jun 2026 &ndash; May 2027</span>
               </div>
               <p class="sub">Student Fellow</p>
-              <p>A year-long program with a Cornell certificate in machine learning. In AI Studio, I am building a model for organ-transplant waitlist outcomes.</p>
+              <p>The program combines a Cornell machine learning certificate with a team project. In AI Studio, I’m modeling outcomes for people on organ transplant waiting lists.</p>
             </article>
           </div>
         </section>

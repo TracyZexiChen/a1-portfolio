@@ -25,7 +25,7 @@ EMAIL: zexic7@uci.edu
   <!-- Header -->
   <header class="site-header">
     <div class="header-inner">
-      <a class="site-name" href="index.html"><span class="logo-mark" aria-hidden="true">TC</span>Tracy Chen</a>
+      <a class="site-name" href="index.html"><span class="logo-mark" aria-hidden="true">TC</span>Zexi (Tracy) Chen</a>
       <nav class="main-nav" aria-label="Main navigation">
         <ul>
           <li><a class="active" href="index.html" aria-current="page">Home</a></li>
@@ -45,17 +45,16 @@ EMAIL: zexic7@uci.edu
         <div class="hero-text">
           <div class="hero-id">
             <img class="hero-photo" src="images/avatar.jpg" alt="Illustrated portrait of Zexi (Tracy) Chen smiling, with cherry blossoms behind her">
-            <p class="pill"><span class="pulse" aria-hidden="true"></span>Applying to PhD programs &middot; Fall 2027</p>
+            <p class="pill"><span class="pulse" aria-hidden="true"></span>UC Irvine &middot; Class of 2027</p>
           </div>
-          <h1 id="hero-title">Hi, I'm Tracy <span class="wave" aria-hidden="true">&#128075;</span></h1>
-          <p class="tagline">I study how the brain <em>sees</em>, and how machines can learn to see a little more like us.</p>
+          <h1 id="hero-title">Hi, I'm Zexi (Tracy) Chen <span class="wave" aria-hidden="true">&#128075;</span></h1>
+          <p class="tagline">My research explores how people and computer vision models <em>see</em> the same images.</p>
           <p>
-            I am a fourth-year student at UC Irvine studying <strong>Cognitive Sciences (Honors)</strong>
-            and <strong>Computer Science</strong>. My research combines fMRI, EEG, psychophysics and
-            eye tracking with graph learning and vision-language models.
+            I’m in my fourth year at UC Irvine, studying <strong>Cognitive Sciences (Honors)</strong>
+            and <strong>Computer Science</strong>. In the lab, I use eye tracking, EEG and fMRI.
           </p>
           <div class="hero-buttons">
-            <a class="btn" href="research.html">See my research</a>
+            <a class="btn" href="research.html#selected">Selected Research</a>
             <a class="btn btn-outline" href="contact.html">Get in touch</a>
           </div>
           <ul class="social">
@@ -74,73 +73,71 @@ EMAIL: zexic7@uci.edu
 
       <!-- Research interests -->
       <section class="section" aria-labelledby="interests-title">
-        <p class="eyebrow">What I work on</p>
         <h2 id="interests-title">Research Interests</h2>
         <div class="interest-grid">
           <div class="interest">
             <span class="interest-icon green"><span class="icon fa-solid fa-eye" aria-hidden="true"></span></span>
             <h3>Visual Neuroscience</h3>
-            <p>How the visual cortex is organized, from the fovea to the periphery, in typical and amblyopic vision.</p>
+            <p>How the brain processes central and peripheral vision in people with and without amblyopia.</p>
           </div>
           <div class="interest">
             <span class="interest-icon peach"><span class="icon fa-solid fa-brain" aria-hidden="true"></span></span>
             <h3>fMRI &amp; EEG</h3>
-            <p>Resting-state connectivity at 3T and 7T, physiological signals, and EEG during natural movie watching.</p>
+            <p>Brain activity at rest and while watching movies.</p>
           </div>
           <div class="interest">
             <span class="interest-icon blue"><span class="icon fa-solid fa-diagram-project" aria-hidden="true"></span></span>
             <h3>Graph Learning</h3>
-            <p>Graph and hypergraph models for brain data, and careful evaluation with nested cross-validation.</p>
+            <p>How well brain networks predict ADHD across different hospitals.</p>
           </div>
           <div class="interest">
             <span class="interest-icon lavender"><span class="icon fa-solid fa-robot" aria-hidden="true"></span></span>
             <h3>Vision-Language Models</h3>
-            <p>How models like CLIP and MLLMs behave under realistic optical blur, compared with human vision.</p>
+            <p>How blur affects what models like CLIP recognize.</p>
           </div>
           <div class="interest">
             <span class="interest-icon green"><span class="icon fa-solid fa-scale-balanced" aria-hidden="true"></span></span>
             <h3>Metacognition</h3>
-            <p>How confident we are in what we see, and how well that confidence matches accuracy.</p>
+            <p>How closely confidence matches accuracy in visual tasks.</p>
           </div>
           <div class="interest">
             <span class="interest-icon peach"><span class="icon fa-solid fa-universal-access" aria-hidden="true"></span></span>
             <h3>Accessible AI</h3>
-            <p>Using computer vision to help blind and low-vision users follow shared screens in meetings.</p>
+            <p>Spoken descriptions of shared screens for blind and low-vision users.</p>
           </div>
         </div>
       </section>
 
       <!-- Selected research -->
       <section class="section" aria-labelledby="featured-title">
-        <p class="eyebrow">Highlights</p>
         <h2 id="featured-title">Selected Research</h2>
         <div class="featured-grid">
           <article class="card feature">
             <img class="project-img" src="images/fmri.svg" alt="Illustration of a brain with colored activation spots">
             <div class="project-body">
               <p class="when">VSS 2026 &middot; 3T &amp; 7T fMRI</p>
-              <h3>The fovea in V1</h3>
-              <p>How the center of vision is wired differently from the periphery, in people with typical and amblyopic vision.</p>
+              <h3><a href="fovea.html">Central vision in V1 ↗</a></h3>
+              <p>A comparison of brain connections for central and peripheral vision.</p>
             </div>
           </article>
           <article class="card feature">
             <img class="project-img" src="images/connectivity.svg" alt="Illustration of a brain connectivity matrix and a small network graph">
             <div class="project-body">
               <p class="when">IEEE BIBM 2026 &middot; Oral</p>
-              <h3>Honest graph learning</h3>
-              <p>A confound-aware check of whether disease-based graph priors really help models on biomedical data.</p>
+              <h3><a href="graphs.html">Predicting ADHD from brain scans ↗</a></h3>
+              <p>A comparison of ADHD prediction models using brain connectivity maps or random weights.</p>
             </div>
           </article>
           <article class="card feature">
             <img class="project-img" src="images/blur.svg" alt="Illustration of a sharp picture next to the same picture blurred">
             <div class="project-body">
               <p class="when">Ongoing &middot; VLMs &amp; optics</p>
-              <h3>Models under blur</h3>
-              <p>How vision-language models change their answers and confidence when images get realistic optical blur.</p>
+              <h3><a href="blur.html">Models under blur ↗</a></h3>
+              <p>Model responses to blurred images compared with human brain responses to clear images.</p>
             </div>
           </article>
         </div>
-        <p class="more-link"><a href="research.html">All research, papers and talks <span class="icon fa-solid fa-arrow-right" aria-hidden="true"></span></a></p>
+        <p class="more-link"><a href="research.html#selected">View all research <span class="icon fa-solid fa-arrow-right" aria-hidden="true"></span></a></p>
       </section>
 
       <!-- News -->
@@ -150,19 +147,19 @@ EMAIL: zexic7@uci.edu
         <ul class="news-list">
           <li>
             <span class="date">Dec 2026</span>
-            <span>Presented our <strong>short paper and oral presentation at IEEE BIBM 2026</strong> on disease-derived priors in biomedical graph learning.</span>
+            <span>Presented our short paper on ADHD prediction at <strong>IEEE BIBM 2026</strong>.</span>
           </li>
           <li>
             <span class="date">Sep 2026</span>
             <span>Received the <strong>Otto Shaler Scholarship</strong> for 2026&ndash;2027.</span>
           </li>
           <li>
-            <span class="date">Aug 2026</span>
-            <span>Finished my summer research internship at the CANDY Lab, Martinos Center (MGH / Harvard Medical School).</span>
+            <span class="date">Nov 2026</span>
+            <span>Finished my internship and research assistantship at the CANDY Lab, Martinos Center (MGH / Harvard Medical School).</span>
           </li>
           <li>
             <span class="date">Jul 2026</span>
-            <span>Started <a href="projects.html">Meeting Intelligence</a>, an accessible meeting agent for blind users.</span>
+            <span>Started <a href="meeting.html">Meeting Intelligence</a>, a Mac app that describes shared screens aloud.</span>
           </li>
           <li>
             <span class="date">Jun 2026</span>
@@ -182,18 +179,18 @@ EMAIL: zexic7@uci.edu
       <!-- Education -->
       <section class="section" aria-labelledby="edu-title">
         <p class="eyebrow">Education</p>
-        <h2 id="edu-title">Where I Study</h2>
+        <h2 id="edu-title">Education</h2>
         <article class="card edu-card">
           <span class="edu-icon" aria-hidden="true"><span class="icon fa-solid fa-graduation-cap"></span></span>
           <div>
             <div class="card-top">
               <h3>University of California, Irvine</h3>
-              <span class="when">Sep 2023 &ndash; Jun 2027</span>
+              <span class="when">Sep 2023 &ndash; Mar 2027 (expected)</span>
             </div>
-            <p class="sub">B.S. Cognitive Sciences (Honors) &amp; B.S. Computer Science &middot; GPA 3.89 / 4.00</p>
+            <p class="sub">B.S. Cognitive Sciences (Honors) &amp; B.S. Computer Science &middot; GPA 3.891 / 4.00</p>
             <ul>
               <li>Honors thesis: <em>Characterizing the Relationship Between Confidence and Accuracy at Intercardinal Visual Field Locations</em></li>
-              <li>Selected coursework: Perception and Attention (Graduate), Computational Models of Cognition (UC Berkeley), Machine Learning, AI, Statistical Modeling, Neural Analytics, Linear Algebra</li>
+              <li>Selected coursework: Perception and Attention (Graduate), Computational Models of Cognition (UC Berkeley), Machine Learning, AI, Statistical Modeling, Neural Analytics, Human–Computer Interaction (INF 131)</li>
             </ul>
           </div>
         </article>
@@ -236,8 +233,8 @@ EMAIL: zexic7@uci.edu
               </tr>
               <tr>
                 <th scope="row" id="award-r5" headers="award-award">UCI UROP Grant and Travel Award</th>
-                <td headers="award-r5 award-year">2025 &amp; 2026</td>
-                <td headers="award-r5 award-amount">$620 + $1,000</td>
+                <td headers="award-r5 award-year">2024&ndash;2027</td>
+                <td headers="award-r5 award-amount">$1,120 in grants + $500 for travel</td>
               </tr>
               <tr>
                 <th scope="row" id="award-r6" headers="award-award">Cognitive Sciences Honors Program</th>

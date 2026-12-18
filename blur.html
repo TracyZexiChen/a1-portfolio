@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Optical blur and AI — Zexi (Tracy) Chen</title>
+<link rel="stylesheet" href="studies.css"><script defer src="studies.js"></script>
+<link rel="stylesheet" href="ongoing.css?v=2"><script defer src="ongoing.js"></script></head><body class="preview blur">
+<nav><a href="index.html">Zexi (Tracy) Chen</a><a href="research.html#selected">Selected</a><a href="research.html#exp-title">Research</a><a href="mailto:zexic7@uci.edu">Email ↗</a></nav>
+<main>
+<header>
+<div><span class="label">Research in progress</span><h1>Optical blur <em>and AI</em></h1><p>Does blur change how closely a vision model matches the human brain?</p></div>
+<figure>
+<div class="comparison">
+  <div><small>Human reference</small><div class="scene"><img src="media/air.svg" alt="Clear illustration of a hot air balloon"></div></div>
+  <div><small>Model input</small><div class="scene"><img class="soft" src="media/air.svg" alt="Striped hot air balloon over a sunlit valley"></div></div>
+</div>
+<div class="controls"><span>Sharp</span><input id="focus-slider" aria-label="Model input blur" type="range" value="75" min="0" max="100"><span>Soft</span></div><figcaption>Drag the slider to blur the illustration on the right.</figcaption></figure>
+</header>
+<section class="split">
+  <div><small>Physiological Optics and Vision Lab</small><h2>What I study</h2></div>
+  <div><p>The stripes can blur together long before the balloon becomes hard to recognize. What changes in a model’s response while it can still recognize the balloon?</p>
+  <p>The study compares which images produce similar responses in the model and the brain. Participants saw clear images. Only the models saw blurred versions. That keeps the human recordings fixed while we ask whether a change in focus makes the model group objects differently.</p></div>
+</section>
+<section class="split">
+  <div><small>EEG &amp; fMRI</small><h2>Matching EEG with fMRI</h2></div>
+  <div><p>The fMRI recordings show how different visual areas respond to objects. EEG lets me trace when similar patterns appear.</p>
+  <p>The comparison covers 87 object concepts shared by both datasets.</p></div>
+</section>
+<figure class="paper" id="fusion">
+  <img src="media/things-eeg-fmri.png" loading="lazy" width="2207" height="742" style="height:auto" alt="EEG and fMRI similarity over time for 87 shared THINGS concepts. The match peaks earlier in V1 and V3 than in the fusiform face area.">
+  <figcaption><strong>EEG–fMRI fusion · Clear images</strong> &nbsp; Each line shows the match between EEG and one visual area over time. Dots mark peak times. Bars show 95% confidence intervals. Click to enlarge.</figcaption>
+</figure>
+<section class="sources" id="sources"><small>Images &amp; brain recordings</small>
+<a href="https://doi.org/10.1371/journal.pone.0223792">THINGS object images ↗</a> · Hebart et al. (2019)<br>
+<a href="https://doi.org/10.1016/j.neuroimage.2022.119754">THINGS-EEG2 ↗</a> · Gifford et al. (2022)<br>
+<a href="https://doi.org/10.7554/eLife.82580">THINGS-fMRI ↗</a> · Hebart et al. (2023)<br>
+<a href="https://doi.org/10.1038/s41593-021-00962-x">Natural Scenes Dataset ↗</a> · Allen et al. (2022)
+</section>
+</main>
+<footer><a href="research.html#selected">← Selected research</a><a href="research.html#exp-title">All research →</a></footer>
+</body></html>

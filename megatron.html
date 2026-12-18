@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Megatron Neurorobot — Zexi (Tracy) Chen</title>
+<link rel="stylesheet" href="studies.css">
+<link rel="stylesheet" href="megatron.css">
+<script defer src="studies.js"></script>
+</head>
+<body>
+<nav><a href="index.html">Zexi (Tracy) Chen</a><a href="projects.html">Projects</a><a href="research.html">Research</a><a href="contact.html">Contact</a></nav>
+<main>
+<header>
+  <div>
+    <h1>Megatron<br><em>Neurorobot</em></h1>
+    <p>We built a LEGO SPIKE Prime robot that learns by trial and error. A red object calls for a sweep of its arm. A green one gets a tune.</p>
+    <a class="read" href="#demos">Watch the demos ↓</a>
+  </div>
+  <figure><img src="media/megatron-2.png" alt="Megatron surrounded by six colored objects in a small arena"></figure>
+</header>
+<section id="demos">
+  <h2>Megatron in action</h2>
+  <p>Select a color to watch Megatron respond with random exploration turned off.</p>
+  <div class="actions">
+    <a href="https://youtu.be/dnvIOp-SGCI"><small>Red ↗</small><h3>Work</h3><p>Megatron sweeps the object aside. The lower its simulated mood, the more times it swings its arm.</p></a>
+    <a href="https://youtu.be/gblFGLCYeac"><small>Green ↗</small><h3>Recharge</h3><p>Megatron plays <em>Ode to Joy</em>. The tune speeds up as its mood improves.</p></a>
+    <a href="https://youtu.be/MYBEv17NU74"><small>Blue ↗</small><h3>Distraction</h3><p>Megatron pauses, and its mood shifts slightly up or down at random.</p></a>
+  </div>
+  <div class="videos">
+    <a href="https://youtu.be/Kj7iqva8NY8">All three actions ↗</a>
+    <a href="https://youtu.be/hTNowgsvgpw">Navigating obstacles ↗</a>
+    <a href="https://youtu.be/uEWokY7bBpQ">Mixed colors with exploration off ↗</a>
+  </div>
+</section>
+<section class="split">
+  <div><h2>Building the sweeping arm</h2>
+    <p>The motor sits at the back of the robot, but the arm swings across the front. We connected the two with a set of gears.</p>
+    <p>A distance sensor tells Megatron when to back up and turn. We programmed this response directly.</p>
+    <p>The color sensor was trickier. Sometimes an object just off center went undetected.</p>
+    <p><a href="https://youtube.com/shorts/wcu7bodUTKE">Watch a missed attempt ↗</a></p>
+  </div>
+  <figure class="paper"><img loading="lazy" src="media/megatron-1.png" alt="Annotated top, rear and front views showing motors, gears, arm and sensors"><figcaption>Motor placement, gearing and sensors</figcaption></figure>
+</section>
+<section class="split">
+  <figure class="paper"><img loading="lazy" src="media/megatron-3.png" alt="Learning loop from color detection to action selection, reward and updates to the internal state"><figcaption>Decision and learning loop</figcaption></figure>
+  <div><h2>Learning by trial and error</h2>
+    <p>A sweep earned a reward for red and a penalty for green or blue. With each trial, Q-learning updated the score for that color and action. Over time, Megatron relied more on those scores and less on random choices.</p>
+    <p>Once Megatron chose an action, a separate mood score from 0 to 40 set the number of sweeps or the tempo of the music. Two green objects could trigger the same melody at different speeds.</p>
+  </div>
+</section>
+<section>
+  <h2>Testing all three colors together</h2>
+  <p>We tested each color separately, then put all three in the arena. Megatron chose the correct action more often as the trials went on. The occasional drops in accuracy show up in the charts below.</p>
+  <div class="plots">
+    <figure class="paper"><img loading="lazy" src="media/megatron-4.png" alt="Robot approaching red, green and blue objects separately and together"><figcaption>The four test conditions</figcaption></figure>
+    <figure class="paper"><img loading="lazy" src="media/megatron-5.png" alt="Running accuracy for each color and the mixed condition"><figcaption>Correct choices over time</figcaption></figure>
+    <figure class="paper"><img loading="lazy" src="media/megatron-6.png" alt="Q-values across trials for each color and the mixed condition"><figcaption>Estimated value of each action</figcaption></figure>
+    <figure class="paper"><img loading="lazy" src="media/megatron-7.png" alt="Simulated mood falls during work, rises during recharge and fluctuates during distraction"><figcaption>Changes in simulated mood</figcaption></figure>
+  </div>
+</section>
+<section class="team">
+  <h2>Tracy Chen, Meera Sriram, Sydney Liu &amp; Theo Benhabiles</h2>
+</section>
+</main>
+<footer><a href="projects.html">← All projects</a><a href="projects.html#videos-title">Other robotics labs →</a></footer>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>FlowCrusade — Zexi (Tracy) Chen</title>
+<link rel="stylesheet" href="studies.css">
+<link rel="stylesheet" href="flowcrusade.css?v=2">
+<script defer src="flowcrusade.js?v=2"></script>
+</head>
+<body>
+<nav><a href="index.html">Zexi (Tracy) Chen</a><a href="projects.html">Projects</a><a href="research.html">Research</a><a href="contact.html">Contact</a></nav>
+<main>
+<header>
+  <div><span class="label">Team lead · February – June 2026</span><h1>Flow<em>Crusade</em></h1></div>
+  <div><p>A planning app for people with ADHD. Turn a large assignment into a small task you can start now.</p>
+  <a class="read" href="#demo">Try the demo ↓</a> &nbsp; <a href="https://github.com/PST-Protocol/FocusTrail">View FocusTrail on GitHub ↗</a></div>
+</header>
+<div id="demo" class="window" role="region" aria-label="Interactive FlowCrusade demo">
+  <div class="app">
+    <div class="toolbar"><strong>✦ &nbsp; FlowCrusade</strong><button id="reset">↺ Reset</button></div>
+    <div class="workspace">
+      <div class="plan">
+        <label for="goal">Your goal</label>
+        <input id="goal" maxlength="80" value="Write a history essay" placeholder="Name your goal">
+        <div class="toolbar"><label for="step">Steps</label><span id="count" aria-live="polite"></span></div>
+        <progress aria-label="Steps completed"></progress>
+        <div id="tasks"></div>
+        <form id="add"><input id="step" maxlength="90" required placeholder="Add a step"><button>Add +</button></form>
+      </div>
+      <div class="focusbox">
+        <div class="dial">
+          <svg aria-hidden="true" viewBox="0 0 36 26" width="64" fill="#d5c5ff">
+            <path d="M4 22V3h4v3h4v3h12V6h4V3h4v19h-4v3H8v-3Z"/>
+            <path fill="#221e38" d="M10 13h3v5h-3zm13 0h3v5h-3zm-7 5h4v2h-4z"/>
+            <path fill="#fc91bc" d="M6 18h5v2H6zm19 0h5v2h-5z"/>
+          </svg>
+          <div id="clock" role="timer">00:15</div>
+          <span id="state">Ready</span>
+        </div>
+        <strong id="current" aria-live="polite"></strong>
+        <div id="lengths" role="group" aria-label="Session length">
+          <button data-sec="15">15 sec</button><button data-sec="300">5 min</button><button data-sec="1500">25 min</button>
+        </div>
+        <div class="actions"><button id="start">Start focus</button><button id="finish">Finish step ✓</button></div>
+        <span id="total"></span>
+      </div>
+    </div>
+  </div>
+</div>
+<p class="hint">Edit the sample plan or select a step to focus on. This demo runs in your browser and resets on reload.</p>
+<details><summary>Original prototype screens</summary>
+<figure id="tour">
+  <div class="switch" role="group" aria-label="Explore prototype screens">
+    <button data-view="home" aria-pressed="false">01 &nbsp; Goal</button>
+    <button data-view="breakdown" aria-pressed="true">02 &nbsp; Steps</button>
+    <button data-view="focus" aria-pressed="false">03 &nbsp; Focus</button>
+  </div>
+  <div class="window"><img id="screen" src="media/flow-breakdown.png" alt="History essay split into research, drafting and proofreading tasks"></div>
+  <figcaption aria-live="polite">Break a history essay into research, drafting and proofreading. Any step can be broken down again.</figcaption>
+</figure></details>
+<section class="split">
+  <div><small>My role · Team of five</small><h2>Making progress visible</h2></div>
+  <div><p>Led a five-person team and developed the game-style progress features in React. My work included time filters for the statistics view, a collection panel and a virtual cat called FlowCat.</p>
+  <p>For a history essay, “find primary sources” gives someone a place to start. Selecting that step keeps it in view while the timer runs. After a session, the dashboard shows focus time, completed sessions and progress toward the next reward.</p></div>
+</section>
+<figure class="gallery">
+  <h2>After a focus session</h2>
+  <div class="screens">
+    <div><small>Activity</small><img loading="lazy" src="media/flow-monitor.png" alt="Example timeline alternating between focus and distraction"></div>
+    <div><small>Statistics</small><img loading="lazy" src="media/flow-stats.png" alt="Example stats with four sessions, daily focus time and a streak"></div>
+    <div><small>Rewards</small><img loading="lazy" src="media/flow-rewards.png" alt="A reward progress bar and upcoming unlocks"></div>
+  </div>
+  <figcaption>FlowCrusade front-end prototype with sample data. The team’s <a href="https://github.com/PST-Protocol/FocusTrail">FocusTrail repository</a> includes Gemini task breakdown and a macOS activity monitor.</figcaption>
+</figure>
+</main>
+<footer><a href="projects.html">← All projects</a><a href="alchemist.html">Alchemist House →</a></footer>
+</body>
+</html>
