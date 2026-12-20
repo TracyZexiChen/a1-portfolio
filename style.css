@@ -1219,3 +1219,41 @@ tbody tr:hover {
     padding: 18px;
   }
 }
+
+/* Research introduction */
+.research-about {
+  background: #e8f1ea;
+  padding: 42px 24px;
+}
+.about-inner {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 4fr 5fr;
+  gap: 6%;
+  color: #405b53;
+}
+.research-about .kicker {
+  font-size: .78rem;
+  letter-spacing: .15em;
+  font-weight: 800;
+  color: #347260;
+}
+.research-about h2 {
+  margin: 16px 0 0;
+  color: #172e2a;
+  font: 800 clamp(34px, 4.2vw, 48px)/1.12 'Nunito Sans', sans-serif;
+  letter-spacing: -.045em;
+}
+.research-about .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  font-weight: 800;
+}
+.research-about .links a { color: #172e2a; }
+@media (max-width: 800px) {
+  .about-inner { grid-template-columns: 1fr; gap: 18px; }
+  .research-about { padding: 28px 24px; }
+  .research-about h2 { margin-top: 6px; }
+}
